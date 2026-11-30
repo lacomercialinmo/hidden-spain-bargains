@@ -19,14 +19,14 @@ dict(slug="moving-to-spain-from-australia-2026", country=C, topic="visas", pilla
 <p>Everyone knows Barcelona and the beaches. Fewer people know the green north-west: Templar castles, Roman gold mines, wine valleys and mountains with brown bears. <a href="/guides/ponferrada-templar-city-of-history.html">Start with Ponferrada</a>.</p>
 {villablino()}""",
   faq=[("Can Australians work in Spain?", "Yes, Australians aged 18–30 can use the working holiday visa; others can work remotely for foreign clients on the digital nomad visa."),
-       ("How much is a home in Spain compared with Australia?", "Australia's national median dwelling value is " + F('price_au') + "; in Villablino homes cost around " + F('price_villablino') + ".")],
+       ("How much is a home in Spain compared with Australia?", "In Australia it is " + F('price_au') + "; in Villablino homes cost around " + F('price_villablino') + ".")],
   sources=src("whv", "dnv_income", "nlv_income", "price_au") + BASE_SOURCES),
 
 dict(slug="priced-out-in-australia-own-a-home-in-spain", country=C, topic="cost", img="town", mins=5,
   kicker=TOPICS["cost"], title="Priced Out in Australia? You Can Still Own a Home in Spain",
   h1="Priced out in Australia? You can still own a home",
   desc=f"Australia's median dwelling is worth {F('price_au').split(' (')[0]}. In a Spanish mountain town, a three-bedroom flat costs a fraction of that, with no mortgage.",
-  lead=f"Rate rises, auctions you can't win, a deposit that keeps moving away. Australia's national median dwelling value is {F('price_au')}. Owning a home doesn't have to be a lifetime project.",
+  lead=f"Rate rises, auctions you can't win, a deposit that keeps moving away. The typical Australian home is now worth {F('price_au')}. Owning a home doesn't have to be a lifetime project.",
   body=f"""{price_table([("Australia (national median dwelling)", F('price_au')), ("Spain (average, per m²)", F('price_spain')), ("Villablino (per m²)", F('price_villablino'))])}
 <h2>A real example</h2>
 <p>Our current flat in Villablino has three bedrooms, 74 m², south-facing rooms and furniture included, listed at €42,000. Add the transfer tax ({F('itp_cyl').split(' (')[0]} in Castile and León) and notary fees, and that is the full price of owning it outright.</p>
@@ -41,9 +41,9 @@ dict(slug="working-holiday-visa-spain-for-australians", country=C, topic="visas"
   kicker=TOPICS["visas"], title="Spain Working Holiday Visa for Australians: A Year in Spain",
   h1="Spain's working holiday visa for Australians",
   desc="Australians aged 18 to 30 can live and work in Spain for up to a year. How it works and how to use it to find the place you'll come back to.",
-  lead=f"If you are an Australian aged 18 to 30, Spain gives you {F('whv')}. It's the gap year that turns into a plan.",
+  lead=f"If you are an Australian aged 18 to 30, you can get {F('whv')}. It's the gap year that turns into a plan.",
   body=f"""<h2>The basics</h2>
-<p>The scheme gives {F('whv')}. You apply at the Spanish consulate in Australia and must show savings and insurance.</p>
+<p>You apply at the Spanish consulate in Australia and must show savings and insurance.</p>
 <h2>Use the year well</h2>
 <ul><li>Learn Spanish properly.</li><li>Live in more than one region: the north is green and mountainous, the south dry and sunny.</li><li>Look at homes and talk to locals about prices.</li></ul>
 <h2>When the year is up</h2>
@@ -61,7 +61,7 @@ dict(slug="ponferrada-templar-city-of-history", country=C, topic="life", mins=6,
   body=f"""<h2>A castle that is the city's heart</h2>
 <p>Ponferrada's castle is one of the great fortresses of north-west Spain. {Fc('pf_castle')}. You don't visit it once; you walk past it on your way to buy bread.</p>
 <h2>Roman gold and a wine valley</h2>
-<p>Las Médulas has been a {F('medulas')}. Around Ponferrada, El Bierzo is a green valley of vineyards and orchards.</p>
+<p>Las Médulas is {F('medulas')}. Around Ponferrada, El Bierzo is a green valley of vineyards and orchards.</p>
 <h2>A real city, not a museum</h2>
 <p>Ponferrada has {F('pf_population')}, the region's reference hospital (Hospital El Bierzo) and a train station: {F('pf_train')}.</p>
 <h2>Mountains next door</h2>
@@ -78,7 +78,7 @@ dict(slug="living-in-the-middle-of-europe", country=C, topic="life", img="town",
   desc="Long-haul flights for every holiday? Living in Spain puts Europe's cities, history and food a short trip away. Here's how connected north-west Spain is.",
   lead="From Australia, Europe is a 20-hour journey. From Spain, it's a weekend. Living here changes what a holiday means.",
   body=f"""<h2>Connected, even from the mountains</h2>
-<p>Villablino is 98 km from León Airport and 153 km from Asturias Airport. From Ponferrada, {F('pf_train')}, and Madrid's airport connects to the whole of Europe.</p>
+<p>Villablino is 98 km from León Airport and 153 km from Asturias Airport. From Ponferrada there is {F('pf_train')}, and Madrid's airport connects to the whole of Europe.</p>
 <h2>Same time zone as Paris and Rome</h2>
 <p>Spain runs on Central European Time, so calls with friends in London, Paris or Berlin are easy. Calls home need planning: eastern Australia is around eight to ten hours ahead of Spain, depending on the season.</p>
 <h2>A base that costs little</h2>
@@ -98,7 +98,7 @@ dict(slug="christmas-in-the-snow-seasons-reversed", country=C, topic="life", img
 <h2>Summer without the burn</h2>
 <p>At about {F('vb_altitude')} above sea level, summer days are warm and nights cool. Rivers, forests and long evenings in the village squares.</p>
 <h2>Four real seasons</h2>
-<p>Green spring meadows, golden autumn birch forests, snow in winter. The valley has been a {F('vb_unesco')}.</p>
+<p>Green spring meadows, golden autumn birch forests, snow in winter. The valley is a {F('vb_unesco')}.</p>
 {villablino()}""",
   faq=[("Does it snow at Christmas in Villablino?", "Snow is common in the mountains in winter; Leitariegos ski resort is about 15 km away."),
        ("Are summers hot?", "Warm by day and cool at night, thanks to the altitude of about " + F('vb_altitude') + ".")],

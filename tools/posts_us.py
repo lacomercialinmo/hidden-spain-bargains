@@ -45,11 +45,11 @@ dict(slug="remote-work-in-spain-on-us-income", country=C, topic="work", img="nat
   body=f"""<h2>The visa</h2>
 <p>You need {F('dnv_income')}. You also need a degree or proven experience in your field, and a letter from your employer or contracts with your clients.</p>
 <h2>Time zones</h2>
-<p>Spain is six hours ahead of New York and nine ahead of California. Many remote workers in Spain work mornings for themselves and afternoons and evenings overlapping US hours.</p>
+<p>For most of the year Spain is six hours ahead of New York and nine ahead of California. Many remote workers in Spain work mornings for themselves and afternoons and evenings overlapping US hours.</p>
 <h2>Taxes</h2>
 <p>As a US citizen you keep filing US returns. If you live in Spain more than 183 days a year you also become a Spanish tax resident. Get cross-border advice before you move.</p>
 <h2>Internet</h2>
-<p>Villablino has fibre in town plus 4G and 5G coverage.</p>
+<p>For homes in the smaller villages we check the connection at the exact address before you decide.</p>
 {villablino()}""",
   faq=[("Can I work for a US company while living in Spain?", "Yes, with the digital nomad visa, if most of your income comes from outside Spain."),
        ("What income do I need?", Fc('dnv_income') + ".")],
@@ -81,7 +81,7 @@ dict(slug="small-town-spain-vs-american-suburbs", country=C, topic="life", img="
 <h2>Nature on the doorstep</h2>
 <p>The town sits in a {F('vb_unesco')}. Trails start from the villages, Leitariegos ski resort is about 15 km away, and a greenway of around 14 km follows the old mining railway.</p>
 <h2>Slower, but connected</h2>
-<p>Fibre internet, two airports within reach (León 98 km, Asturias 153 km) and trains to Madrid from Ponferrada: {F('pf_train')}.</p>
+<p>Fibre internet, two airports within reach (León 98 km, Asturias 153 km) and, from Ponferrada, {F('pf_train')}.</p>
 {villablino()}""",
   faq=[("Do I need a car in Villablino?", "Not for daily errands in town. A car helps for trips to the mountains and airports."),
        ("How far is Villablino from an airport?", "León Airport is 98 km and Asturias Airport 153 km.")],

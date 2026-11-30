@@ -36,9 +36,9 @@ dict(slug="working-holiday-visa-spain-for-new-zealanders", country=C, topic="vis
   kicker=TOPICS["visas"], title="Spain Working Holiday Visa for New Zealanders",
   h1="Spain's working holiday visa for New Zealanders",
   desc="Kiwis aged 18 to 30 can live and work in Spain for up to a year. How the scheme works and how to use your OE to find a place to come back to.",
-  lead=f"The OE is a Kiwi tradition. Spain's version gives New Zealanders {F('whv')}.",
+  lead=f"The OE is a Kiwi tradition. Spain's version gives New Zealanders aged 18 to 30 {F('whv')}.",
   body=f"""<h2>The basics</h2>
-<p>The scheme gives {F('whv')}. You apply through the Spanish consulate and show savings and insurance.</p>
+<p>You apply through the Spanish consulate and show savings and insurance.</p>
 <h2>Beyond London</h2>
 <p>Most Kiwis do their OE in London. Spain offers a different year: lower costs, sun, mountains and a language that opens up a whole continent.</p>
 <h2>Staying on</h2>
@@ -56,9 +56,9 @@ dict(slug="brown-bears-and-birch-forests", country=C, topic="life", img="nature"
   body=f"""<h2>The bears of the Cantabrian Mountains</h2>
 <p>The Laciana Valley, around Villablino, is one of the strongholds of the Cantabrian brown bear and the capercaillie. The bears live in the mountains, not in town.</p>
 <h2>Where to watch them</h2>
-<p>Next door in Asturias, Somiedo is {F('somiedo')}.</p>
+<p>Next door, Somiedo is {F('somiedo')}.</p>
 <h2>Forests you'll walk every weekend</h2>
-<p>The valley has been a {F('vb_unesco')}, with peaks above 2,000 metres and some of the finest birch forests in the Iberian Peninsula.</p>
+<p>The valley is a {F('vb_unesco')}, with peaks above 2,000 metres and some of the finest birch forests in the Iberian Peninsula.</p>
 {villablino()}""",
   faq=[("Are there bears in Spain?", "Yes. The Cantabrian brown bear lives in the mountains of north-west Spain."),
        ("Where can I see bears?", "Guided bear-watching trips run in Somiedo Natural Park, Asturias.")],
@@ -68,9 +68,9 @@ dict(slug="las-medulas-and-el-bierzo-landscapes", country=C, topic="life", img="
   kicker=TOPICS["life"], title="Las Médulas and El Bierzo: Landscapes That Rival Home",
   h1="Las Médulas and El Bierzo: landscapes that rival home",
   desc="Red Roman gold mines, vineyards and mountain villages. Why El Bierzo, in north-west Spain, wins over people who grew up with New Zealand's landscapes.",
-  lead=f"You grew up with some of the world's great landscapes, so you're hard to impress. Las Médulas might do it: a {F('medulas')}.",
+  lead=f"You grew up with some of the world's great landscapes, so you're hard to impress. Las Médulas might do it: {F('medulas')}.",
   body=f"""<h2>Las Médulas</h2>
-<p>Red peaks and tunnels carved by Roman engineers, rising from chestnut forests. It has been a {F('medulas')}.</p>
+<p>Red peaks and tunnels carved by Roman engineers, rising from chestnut forests. The whole landscape was shaped by Roman gold mining.</p>
 <h2>El Bierzo</h2>
 <p>A green basin of vineyards around Ponferrada, a city of {F('pf_population')}. {Fc('pf_castle')}.</p>
 <h2>The Laciana Valley</h2>
@@ -90,7 +90,7 @@ dict(slug="remote-work-from-spain-on-nz-income", country=C, topic="work", img="l
 <h2>Time zones</h2>
 <p>New Zealand is around ten to twelve hours ahead of Spain, depending on the season. Early mornings in Spain overlap with the NZ evening; many people build async work around it.</p>
 <h2>Internet</h2>
-<p>Villablino has fibre in town plus 4G and 5G.</p>
+<p>For homes in the smaller villages we check the connection at the exact address before you decide.</p>
 <h2>Taxes</h2>
 <p>Spend more than 183 days a year in Spain and you normally become a Spanish tax resident. Get cross-border advice first.</p>
 {villablino()}""",

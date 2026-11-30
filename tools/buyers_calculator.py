@@ -13,7 +13,7 @@ REGIONS = [
     ("Murcia", 7.75),
     ("Valencia region (Valencia, Alicante, Castellón)", 9),
 ]
-RATES = {"GBP": 0.83735, "USD": 1.0990, "CAD": 1.5723, "AUD": 1.6487, "NZD": 1.9968}  # ECB reference rates, 20 Nov 2026
+RATES = {"GBP": 0.83504, "USD": 1.0957, "CAD": 1.5608, "AUD": 1.6431, "NZD": 1.9990}  # ECB reference rates, 27 Nov 2026
 
 CALC = """
 <style>
@@ -40,7 +40,7 @@ CALC = """
 <p style="font-size:13px;color:var(--muted)" id="cn"></p>
 </div>
 <script>(function(){
-var R=%RATES%,S={GBP:"£",USD:"US$",CAD:"C$",AUD:"A$",NZD:"NZ$"},D="20 November 2026";
+var R=%RATES%,S={GBP:"£",USD:"US$",CAD:"C$",AUD:"A$",NZD:"NZ$"},D="27 November 2026";
 try{fetch("https://api.frankfurter.dev/v1/latest?base=EUR&symbols=GBP,USD,CAD,AUD,NZD").then(function(r){return r.json()}).then(function(j){if(j&&j.rates){R=j.rates;D=j.date;run()}}).catch(function(){})}catch(e){}
 function eur(n){return "€"+Math.round(n).toLocaleString("en-GB")}
 function fx(n,c){return c==="EUR"?"":" ("+S[c]+Math.round(n*R[c]).toLocaleString("en-GB")+")"}

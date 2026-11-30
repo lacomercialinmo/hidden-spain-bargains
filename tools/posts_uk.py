@@ -36,7 +36,7 @@ dict(slug="retire-in-spain-on-a-uk-state-pension", country=C, topic="retire", im
 <h2>Step 3: a home with no mortgage</h2>
 <p>Retiring without rent or a mortgage changes everything. With homes in Villablino at around {F('price_villablino')}, many people can buy outright with the money from selling a UK home, and keep the rest as savings.</p>
 <h2>Why a mountain town and not the Costas?</h2>
-<p>Green valleys, four seasons, stone villages and no tourist crowds. Life is quiet, but the town has a health centre, pharmacies and shops within walking distance.</p>
+<p>Green valleys, four seasons, stone villages and no tourist crowds. Life is quiet, but everything you need day to day is within walking distance.</p>
 {villablino()}""",
   faq=[("How much do I need for the non-lucrative visa?", Fc('nlv_income') + "."),
        ("Will I get free healthcare in Spain as a UK pensioner?", Fc('uk_s1') + ".")],
@@ -98,13 +98,13 @@ dict(slug="green-spain-for-brits-who-dont-want-the-costas", country=C, topic="li
   desc="Mountains, forests, four seasons and stone villages: the Spain most British buyers never see, and why the Laciana Valley could suit you.",
   lead="Not everyone dreams of a beach bar. North-west Spain is green, mountainous and quiet, more Lake District than Benidorm, but with more sun and much lower prices.",
   body=f"""<h2>What it is like</h2>
-<p>The Laciana Valley has been a {F('vb_unesco')}, with peaks above 2,000 metres, birch forests and rivers. The weather has four real seasons: {F('vb_climate')}.</p>
+<p>The Laciana Valley is a {F('vb_unesco')}, with peaks above 2,000 metres, birch forests and rivers. The weather has four real seasons: {F('vb_climate')}.</p>
 <h2>Wildlife</h2>
 <p>The mountains around the valley are home to the Cantabrian brown bear and the capercaillie. They live in the mountains, not in town. Next door, Somiedo is {F('somiedo')}.</p>
 <h2>Winter sports and walking</h2>
 <p>Leitariegos ski resort is about 15 km from Villablino, and trails start from the villages of the valley.</p>
 {villablino()}""",
-  faq=[("Is north-west Spain rainy?", "It is greener and wetter than southern Spain, with drier summers: " + F('vb_climate') + "."),
+  faq=[("Is north-west Spain rainy?", "It is greener and wetter than southern Spain: " + F('vb_climate') + "."),
        ("Are there bears near Villablino?", "Yes, in the surrounding mountains, not in town.")],
   sources=src("vb_climate", "somiedo") + BASE_SOURCES),
 ]

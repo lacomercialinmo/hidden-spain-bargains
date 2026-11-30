@@ -25,7 +25,7 @@ dict(slug="moving-to-spain-from-canada-2026", country=C, topic="visas", pillar=T
 dict(slug="from-toronto-to-castellon", country=C, topic="cost", mins=6,
   kicker=TOPICS["cost"], title="From Toronto to Castellón: Trading Stress for the Sea",
   h1="From Toronto to Castellón: trading stress for the Mediterranean",
-  desc="A Toronto home averages over C$1 million. On Spain's Castellón coast, homes average about €1,450/m², with mild winters and warm seas.",
+  desc="A Toronto home averages over C$1 million. On Spain's Castellón coast, homes average about €1,520/m², with mild winters and warm seas.",
   lead=f"You work hard, you pay a fortune and you still feel you're running to stand still. The average home in the Greater Toronto Area sells for {F('price_toronto')}. On the Mediterranean coast of Castellón, homes average {F('cs_price_prov')}.",
   body=f"""<h2>A different kind of rich</h2>
 <p>Some of the happiest people we know left big, expensive cities for smaller places where life is slower. Castellón is that kind of place: a Mediterranean province between Valencia and Barcelona, with beaches, orange groves, mountain villages inland and a calm provincial capital.</p>
@@ -83,13 +83,13 @@ dict(slug="work-remotely-from-spain-for-a-canadian-company", country=C, topic="w
   body=f"""<h2>The visa</h2>
 <p>You need {F('dnv_income')}, plus a degree or proven experience and a letter from your employer or contracts with clients.</p>
 <h2>Time zone</h2>
-<p>Spain is six hours ahead of Toronto. A common rhythm: your own time in the morning, Canadian meetings in the afternoon.</p>
+<p>For most of the year Spain is six hours ahead of Toronto. A common rhythm: your own time in the morning, Canadian meetings in the afternoon.</p>
 <h2>Internet</h2>
-<p>Villablino has fibre internet in town plus 4G and 5G.</p>
+<p>For homes in the smaller villages we check the connection at the exact address before you decide.</p>
 <h2>Taxes</h2>
 <p>If you live in Spain more than 183 days a year you normally become a Spanish tax resident. Plan the move with a cross-border tax adviser.</p>
 {villablino()}""",
-  faq=[("What is the time difference between Toronto and Spain?", "Spain is six hours ahead of Toronto."),
+  faq=[("What is the time difference between Toronto and Spain?", "For most of the year Spain is six hours ahead of Toronto (five for a few weeks in spring and autumn, when the clocks change on different dates)."),
        ("How much income do I need?", Fc('dnv_income') + ".")],
   sources=src("dnv_income") + BASE_SOURCES),
 
@@ -103,7 +103,7 @@ dict(slug="retire-in-spain-from-canada", country=C, topic="retire", img="heritag
 <h2>The home</h2>
 <p>In Villablino homes cost around {F('price_villablino')}; in Castellón city, {F('cs_price_city')}. Mountains or sea, the maths works.</p>
 <h2>Healthcare</h2>
-<p>Villablino has a health centre with an emergency service. The reference hospital is Hospital El Bierzo in Ponferrada.</p>
+<p>Non-lucrative visa applicants need private health insurance with full cover in Spain.</p>
 {villablino()}""",
   faq=[("What visa do I need to retire in Spain?", "Usually the non-lucrative visa: " + F('nlv_income') + "."),
        ("How much is a home in Spain?", "In Villablino around " + F('price_villablino') + "; in Castellón city " + F('cs_price_city') + ".")],
