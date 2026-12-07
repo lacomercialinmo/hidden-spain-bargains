@@ -4,6 +4,7 @@
 |---|---|---|---|---|
 | 2026-11-16 | Artículo viral: 7 pueblos <1.150 €/m² con tren directo a Madrid | /guides/spanish-towns-under-1150-m2-with-a-direct-train-to-madrid.html | tiktok, facebook, reddit, whatsapp (`?utm_source=<red>&utm_campaign=7-towns-train`) | pendiente |
 | 2026-11-16 | Calculadora de costes de compra en la moneda del lector (+ formulario «cost-check») | /buyers-guide/purchase-cost-calculator.html | tiktok, whatsapp (`utm_campaign=calculator`) | pendiente |
+| 2026-12-07 | Noticia: planes de vivienda del nuevo Gobierno PP-Vox para compradores extranjeros (con Short de YouTube incrustado) | /guides/spain-new-government-housing-plans-foreign-buyers.html | youtube, tiktok (`utm_campaign=pp-vox-housing`) | pendiente |
 
 Notas
 - Medir en /stats (canal) y en Netlify Forms (formularios «cost-check» y «property-request»).
