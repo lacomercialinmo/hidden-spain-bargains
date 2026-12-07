@@ -9,3 +9,5 @@ Every change to the site:
 Weekly (scheduled task, Monday morning): full fact re-verification + full proofreading pass + rebuild + push, with a short report to the owner.
 
 Rules: never mention or link Idealista; only favourable property data except legally required items (energy rating); every figure must have a source.
+
+Dates: `build.py` takes the site's "last checked" date (dateModified, sitemap lastmod, footer, article meta) from the newest `checked` in `facts.py`, so the weekly re-verification updates it automatically. Area prices have their own date (`AREAS_UPDATED` in `build.py`): change it whenever `tools/areas.py` prices are refreshed. The build also writes `404.html`, `llms-full.txt` and adds width/height to every local image.

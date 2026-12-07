@@ -8,8 +8,24 @@ import facts, proofcheck
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site")
-UPDATED = "2026-11-14"
-UPDATED_TXT = "November 2026"
+import datetime as _dt, subprocess
+# Date the figures were last re-verified (the weekly maintenance updates facts.py), used for dateModified, sitemap and footer.
+UPDATED = max(f["checked"] for f in facts.FACTS.values())
+_UD = _dt.date.fromisoformat(UPDATED)
+UPDATED_TXT = _UD.strftime("%B %Y")
+UPDATED_LONG = f"{_UD.day} {_UD.strftime('%B %Y')}"
+# Area prices (tools/areas.py) are refreshed separately; change this when they are.
+AREAS_UPDATED = "2026-11-14"
+AREAS_UPDATED_TXT = "November 2026"
+
+def first_published(rel):
+    """Date the page first appeared in git (YYYY-MM-DD), or UPDATED for new pages."""
+    try:
+        out = subprocess.run(["git", "log", "--diff-filter=A", "--format=%as", "--", os.path.join("site", rel)],
+                             cwd=ROOT, capture_output=True, text=True, timeout=20).stdout.split()
+        return out[-1] if out else UPDATED
+    except Exception:
+        return UPDATED
 CONTACT_EMAIL = os.environ.get("HSB_EMAIL", "")  # set by the site owner; the contact form works without it
 
 COUNTRIES = {
@@ -45,6 +61,8 @@ def head(title, desc, canon, extra=""):
     return (f'<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<meta name="google-site-verification" content="kCta2btLq9rKCqOUcBMmTvmteFqt5vCFLEUo2fACB5U">\n'
             f'<title>{e(title)}</title>\n<meta name="description" content="{e(desc)}">\n<link rel="canonical" href="{canon}">\n'
             f'<meta property="og:title" content="{e(title)}">\n<meta property="og:description" content="{e(desc)}">\n<meta property="og:url" content="{canon}">\n'
+            f'<meta name="twitter:card" content="summary_large_image">\n'
+            + ('' if 'og:image' in extra else f'<meta property="og:image" content="{BASE}/img/villablino-laciana-valley.jpg">\n') +
             f'{FONTS}\n<link rel="stylesheet" href="/css/guide.css">\n{NAV_HEAD}\n{extra}\n</head>\n<body>\n{nav_html()}\n')
 
 def footer():
@@ -88,7 +106,7 @@ def article(p, related, section, section_url, who):
     faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub("<[^>]+>", "", a)}} for q, a in p["faq"]]}
     art_ld = {"@context": "https://schema.org", "@type": "Article", "headline": p["h1"], "description": p["desc"], "inLanguage": "en",
-              "datePublished": UPDATED, "dateModified": UPDATED, "mainEntityOfPage": url,
+              "datePublished": p.get("published", UPDATED), "dateModified": UPDATED, "mainEntityOfPage": url,
               "author": {"@type": "Organization", "name": "La Comercial Inmobiliaria"},
               "publisher": {"@type": "Organization", "name": "Hidden Spain Bargains by La Comercial Inmobiliaria"}}
     if p.get("slug") in ART_IMG:
@@ -104,7 +122,7 @@ def article(p, related, section, section_url, who):
     return (head(p["title"], p["desc"], url, og + ld) +
             f'<div class="wrap crumbs"><a href="/">Home</a> › <a href="{section_url}">{e(section)}</a></div>'
             f'<header class="head"><div class="kicker">{e(p["kicker"])}</div><h1>{e(p["h1"])}</h1><p class="lead">{p["lead"]}</p>'
-            f'<p class="meta">By La Comercial Inmobiliaria · Legal and tax figures checked {UPDATED_TXT} · {p.get("mins", 6)} min read</p></header>'
+            f'<p class="meta">By La Comercial Inmobiliaria · Figures last checked {UPDATED_LONG} · {p.get("mins", 6)} min read</p></header>'
             f'{cover}<article class="body">{p["body"]}{cta(who)}<h2>Frequently asked questions</h2>{faq_html}'
             f'<h2>Sources</h2><ul class="src">{src_html}</ul>'
             '<p class="src">Rules and figures change. We re-check them every time we update this site, but always confirm with a Spanish lawyer, tax adviser or the consulate before you act.</p></article>'
@@ -325,7 +343,7 @@ def homepage(guides):
     topics = "".join(f'<a href="/guides/#{c}">{e(n)}</a>' for c, n in TOPICS.items())
     return (head("Homes for Sale in Spain, Found and Negotiated for You", "Hand-picked homes in quiet, beautiful parts of Spain. We research the area and negotiate the price for you. You only pay if you buy.", BASE + "/", PROP_CSS + HOME_CSS + og + ldh) +
         f'<section class="hhero">{hero_mosaic()}<div class="wrap"><div class="eyebrow">Your property shopper in Spain</div>'
-        '<h1>Your home in Spain, found and negotiated for you.</h1>'
+        '<h1>Affordable homes in quiet Spanish towns, found and negotiated for you.</h1>'
         '<p>We find hidden bargains in quiet, beautiful parts of Spain, explain the area like a local, and negotiate the price on your behalf. You only pay if you buy.</p>'
         '<div class="btns"><a class="btn" href="/properties/">See homes</a><a class="btn ghost" href="https://wa.me/34641188959?text=Hi%2C%20I%27m%20interested%20in%20homes%20in%20Spain" target="_blank" rel="noopener">WhatsApp us</a></div></div></section>' + hero_credits() +
         '<section class="trust"><ul><li><b>You pay only if you buy</b>Half of the saving we get, min. €605</li><li><b>We work for you</b>Not for the seller</li><li><b>Checked figures</b>Official sources, dated</li><li><b>In English</b>From first message to keys</li></ul></section>'
@@ -360,6 +378,74 @@ def legal_page(slug, title, body):
     return (head(title + " | Hidden Spain Bargains", title + " of Hidden Spain Bargains.", f"{BASE}/{slug}.html", '<meta name="robots" content="noindex,follow">') +
             f'<header class="head"><div class="kicker">Legal</div><h1>{e(title)}</h1><p class="meta">Last updated {UPDATED_TXT}</p></header><article class="body legal">{body}</article>' + footer())
 
+def not_found_page():
+    import areas as AR
+    picks = "".join(f'<li><a href="/areas/{a["slug"]}/">Living in {e(a["name"])}</a></li>' for a in AR.AREAS[:8])
+    return (head("Page not found | Hidden Spain Bargains", "This page does not exist. Find homes, area guides and articles about moving to Spain.", BASE + "/404.html",
+                 '<meta name="robots" content="noindex,follow">') +
+            '<header class="head"><div class="kicker">Error 404</div><h1>We could not find that page</h1>'
+            '<p class="lead">It may have moved. These are the best places to start:</p></header>'
+            '<article class="body"><ul><li><a href="/properties/">Homes for sale</a></li><li><a href="/areas/">Area guides: affordable places to live in Spain</a></li>'
+            '<li><a href="/guides/">Articles about moving to Spain</a></li><li><a href="/buyers-guide/buying-costs-and-taxes.html">Costs and taxes of buying in Spain</a></li>'
+            '<li><a href="/buyers-guide/purchase-cost-calculator.html">Purchase cost calculator</a></li></ul>'
+            f'<h2>Popular area guides</h2><ul>{picks}</ul></article>' + footer())
+
+def llms_full(urls):
+    """Plain-text version of every guide, buyers-guide and area page, for AI assistants."""
+    out = ["# Hidden Spain Bargains — full text", "",
+           f"> All guides, buyers-guide pages and area guides as plain text. Figures last checked {UPDATED_LONG}; each page lists its sources at {BASE}.", ""]
+    for u in urls:
+        if not (u.startswith("/guides/") or u.startswith("/buyers-guide/") or u.startswith("/areas/")) or u.endswith("/guides/") or u == "/areas/":
+            continue
+        rel = u[1:] + ("index.html" if u.endswith("/") else "")
+        try:
+            s = open(os.path.join(SITE, rel), encoding="utf-8").read()
+        except OSError:
+            continue
+        s = re.sub(r"<script.*?</script>|<style.*?</style>|<nav.*?</nav>|<footer.*?</footer>|<section class=\"related\".*?</section>|<div class=\"cta\">.*?</div></div>", " ", s, flags=re.S)
+        h1 = re.search(r"<h1[^>]*>(.*?)</h1>", s, re.S)
+        m = re.search(r'<header class="head">.*?</article>', s, re.S)
+        if not (h1 and m):
+            continue
+        t = re.sub(r"</(p|h2|h3|li|summary|details|div)>", "\n", m.group(0))
+        t = re.sub(r"<h2[^>]*>", "\n## ", t)
+        t = html.unescape(re.sub(r"<[^>]+>", " ", t))
+        t = "\n".join(re.sub(r"[ \t]+", " ", x).strip() for x in t.splitlines())
+        t = re.sub(r"\n{3,}", "\n\n", t).strip()
+        out += ["---", f"# {html.unescape(re.sub('<[^>]+>', '', h1.group(1))).strip()}", f"URL: {BASE}{u}", "", t, ""]
+    return "\n".join(out) + "\n"
+
+_IMG_SIZE = {}
+def postprocess_images():
+    """Adds width/height to local <img> tags so the browser reserves space (prevents layout shift)."""
+    try:
+        from PIL import Image
+    except ImportError:
+        return
+    def size(src):
+        if src not in _IMG_SIZE:
+            path = os.path.join(SITE, src.lstrip("/"))
+            try:
+                with Image.open(path) as im:
+                    _IMG_SIZE[src] = im.size
+            except Exception:
+                _IMG_SIZE[src] = None
+        return _IMG_SIZE[src]
+    def fix(m):
+        tag = m.group(0)
+        if re.search(r"\swidth=", tag):
+            return tag
+        src = re.search(r'\ssrc="(/[^"]+)"', tag)
+        wh = size(src.group(1)) if src else None
+        if not wh:
+            return tag
+        return tag[:4] + f' width="{wh[0]}" height="{wh[1]}"' + tag[4:]
+    for path in glob.glob(os.path.join(SITE, "**", "*.html"), recursive=True):
+        s = open(path, encoding="utf-8").read()
+        n = re.sub(r"<img\b[^>]*>", fix, s)
+        if n != s:
+            open(path, "w", encoding="utf-8").write(n)
+
 def inject_nav(rel):
     path = os.path.join(SITE, rel)
     s = open(path).read()
@@ -382,6 +468,7 @@ def main():
     buyers = load("buyers_*.py")
     for p in guides:
         p["url"] = f'/guides/{p["slug"]}.html'
+        p["published"] = first_published(f'guides/{p["slug"]}.html')
         body = p["body"].replace("<!--CLOSER-->", closer(p["topic"], p["country"])).replace("§HW§", home_word(p["country"]))
         parts = body.split("<h2>")
         if len(parts) > 2:
@@ -389,11 +476,15 @@ def main():
         p["body"] = body
     for p in buyers:
         p["url"] = f'/buyers-guide/{p["slug"]}.html'
+        p["published"] = first_published(f'buyers-guide/{p["slug"]}.html')
     for p in guides + buyers:
         assert len(p["title"]) <= 65, (p["slug"], len(p["title"]))
         assert len(p["desc"]) <= 160, (p["slug"], len(p["desc"]))
     for p in guides:
-        same = ([q for q in guides if q["country"] == p["country"] and q is not p] + [q for q in guides if q.get("topic") == p.get("topic") and q["country"] != p["country"]])[:3]
+        sc = [q for q in guides if q["country"] == p["country"]]
+        i = sc.index(p)
+        ring = sc[i + 1:] + sc[:i]
+        same = (ring[:3] + [q for q in guides if q.get("topic") == p.get("topic") and q["country"] != p["country"]])[:3]
         write(f'guides/{p["slug"]}.html', article(p, same + buyers[:3], "Articles", "/guides/", ""))
     for p in buyers:
         rel = [q for q in buyers if q is not p] + [q for q in guides if q.get("pillar")][:3]
@@ -404,14 +495,14 @@ def main():
         if pv["active"]:
             write(f'properties/{pv["slug"]}/index.html', province_page(pv))
     import areagen
-    area_urls = areagen.build(dict(e=e, BASE=BASE, head=head, footer=footer, cta=cta, write=write, UPDATED=UPDATED, UPDATED_TXT=UPDATED_TXT))
+    area_urls = areagen.build(dict(e=e, BASE=BASE, head=head, footer=footer, cta=cta, write=write, UPDATED=AREAS_UPDATED, UPDATED_TXT=AREAS_UPDATED_TXT))
     write("index.html", homepage(guides))
     # Legal notice and privacy pages are static (site/legal-notice.html, site/privacy.html), edited by hand.
     for rel in ["thanks.html", "areas/villablino/index.html"] + [prop_url(p)[1:] for p in PROPERTIES]:
         inject_nav(rel)
     urls = ["/", "/areas/villablino/"] + area_urls + ["/properties/", "/guides/"] + [f'/properties/{pv["slug"]}/' for pv in PROVINCES if pv["active"]] + [prop_url(p) for p in PROPERTIES] + [p["url"] for p in buyers + guides]
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-          "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{UPDATED}</lastmod></url>\n" for u in urls) + "</urlset>\n")
+          "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{AREAS_UPDATED if u.startswith('/areas/') and u != '/areas/villablino/' else UPDATED}</lastmod></url>\n" for u in urls) + "</urlset>\n")
     bots = ["*", "GPTBot", "ChatGPT-User", "OAI-SearchBot", "ClaudeBot", "Claude-User", "Claude-SearchBot", "Google-Extended", "PerplexityBot", "Bingbot"]
     write("robots.txt", "".join(f"User-agent: {b}\nAllow: /\nDisallow: /stats\n\n" for b in bots) + f"Sitemap: {BASE}/sitemap.xml\n")
     L = ["# Hidden Spain Bargains — by La Comercial Inmobiliaria", "",
@@ -426,6 +517,9 @@ def main():
             L += ["", f"## {name}"] + [f'- [{p["h1"]}]({BASE}{p["url"]}): {p["desc"]}' for p in ps]
     L += ["", "## Contact", "- Agency: La Comercial Inmobiliaria", "- WhatsApp / phone: +34 641 18 89 59", "- Web: https://lacomercial.app.link"]
     write("llms.txt", "\n".join(L) + "\n")
+    write("404.html", not_found_page())
+    write("llms-full.txt", llms_full(urls))
+    postprocess_images()
     proofcheck.run(strict=True)
     print(f"built: {len(guides)} articles, {len(buyers)} buyers-guide pages, {len(PROPERTIES)} properties")
 

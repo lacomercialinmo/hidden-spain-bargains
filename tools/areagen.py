@@ -108,8 +108,8 @@ def page(a, others, B):
     faq.append((f'Can you find me a home in {a["name"]}?',
                 f'Yes. Tell us your budget and what you need. We search {a["name"]} and the area around it, check each home, and negotiate the price for you. You pay only if you buy.'))
     title = f'Living in {a["name"]}, Spain: Prices & Life | Hidden Spain Bargains'
-    if len(title) > 65:
-        title = f'Living in {a["name"]}, Spain | Hidden Spain Bargains'
+    if len(title) > 60:
+        title = f'Living in {a["name"]}, Spain: Prices & Life'
     desc = (f'{a["name"]} ({a["prov"]}): flats about {eur(a["flat"])}/m²' + (f', {p}% below the Spanish average' if p > 0 else '') +
             '. Services, transport and who it suits.')[:158]
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": f'Living in {a["name"]}, Spain', "description": desc, "inLanguage": "en",
@@ -177,7 +177,9 @@ def index(B):
 
 def build(B):
     for a in AR.AREAS:
-        others = [o for o in AR.AREAS if o["group"] == a["group"] and o is not a][:6]
+        grp = [o for o in AR.AREAS if o["group"] == a["group"]]
+        i = grp.index(a)
+        others = (grp[i + 1:] + grp[:i])[:6]  # the next six in the group, so every guide gets inbound links
         B["write"](f'areas/{a["slug"]}/index.html', page(a, others, B))
     B["write"]("areas/index.html", index(B))
     return ["/areas/"] + [f'/areas/{a["slug"]}/' for a in AR.AREAS]
