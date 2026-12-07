@@ -42,7 +42,7 @@ def e(s):
     return html.escape(str(s), quote=True)
 
 def head(title, desc, canon, extra=""):
-    return (f'<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+    return (f'<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<meta name="google-site-verification" content="kCta2btLq9rKCqOUcBMmTvmteFqt5vCFLEUo2fACB5U">\n'
             f'<title>{e(title)}</title>\n<meta name="description" content="{e(desc)}">\n<link rel="canonical" href="{canon}">\n'
             f'<meta property="og:title" content="{e(title)}">\n<meta property="og:description" content="{e(desc)}">\n<meta property="og:url" content="{canon}">\n'
             f'{FONTS}\n<link rel="stylesheet" href="/css/guide.css">\n{NAV_HEAD}\n{extra}\n</head>\n<body>\n{nav_html()}\n')
