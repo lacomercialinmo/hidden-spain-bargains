@@ -39,6 +39,7 @@ ART_IMG = {
 
 # Real photos (not AI): shown with a plain caption instead of the illustration label.
 PHOTO_IMG = {
+    "whole-village-in-asturias-for-28500-euros": "Stone houses with thatched roofs in Somiedo, Asturias (illustrative). Photo: Ángel M. Felicísimo, CC BY 2.0, Wikimedia Commons",
     "jesus-calleja-favourite-mountain-pena-ubina": "Peña Ubiña with a dusting of snow above green mountain pastures",
 }
 ART_IMG.update(PHOTO_IMG)

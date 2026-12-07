@@ -5,6 +5,50 @@ from postlib import TOPICS, BASE_SOURCES
 C = "all"
 
 POSTS = [
+dict(slug="whole-village-in-asturias-for-28500-euros", country=C, topic="cost", mins=5,
+  kicker=TOPICS["cost"], title="A Whole Village in Asturias for €28,500: The Catches",
+  h1="A whole village in Asturias for €28,500: what you get, and the three catches",
+  desc="A hamlet with 7 stone houses, 2 hectares of woodland and a waterfall nearby is for sale in western Asturias for €28,500. What you get and what to check.",
+  lead="A whole hamlet in western Asturias, in green northern Spain, is on sale for €28,500. That buys seven old stone houses, about 13 buildings in total and two plots of land with a river nearby and a waterfall 800 metres away. It is a real bargain on paper, but it comes with three catches you should know before you fall in love with it.",
+  body="""<div class="box"><p><b>The story:</b> the listing was published by the specialist portal Aldeas Abandonadas and reported by the Spanish press on 6 and 7 December 2026 (reference AAD11-26aldeasturias28). The photos on this page are illustrative: they show the area and similar villages, not the hamlet for sale.</p></div>
+<h2>What €28,500 buys</h2>
+<div class="tablewrap"><table><tr><th>Item</th><th>According to the listing</th></tr>
+<tr><td>Price</td><td>€28,500</td></tr>
+<tr><td>Houses</td><td>7 to 8 old stone houses, about 13 buildings in total</td></tr>
+<tr><td>Land</td><td>2 plots, 20,917 m² (about 2.1 hectares, or 5 acres)</td></tr>
+<tr><td>Nature</td><td>Native woodland, mostly oak, with chestnut and pine; plots enclosed by dry-stone walls</td></tr>
+<tr><td>Water</td><td>A river runs nearby; a waterfall about 800 m away</td></tr>
+<tr><td>Location</td><td>Western Asturias; nearest village about 1.3 km in a straight line; the coast about 30 minutes by car</td></tr>
+<tr><td>Possible uses</td><td>Home or business, according to the seller</td></tr></table></div>
+<p>That works out at roughly €4,000 per house, or €1.36 per square metre of land.</p>
+<figure class="cover"><img src="/img/articles/whole-village-in-asturias-for-28500-euros-taramundi.jpg" alt="Stone houses with slate roofs in Taramundi, western Asturias" loading="lazy"><figcaption>Stone and slate houses in Taramundi, western Asturias (illustrative). Photo: FLAVIVSAETIVS, CC BY-SA 4.0, Wikimedia Commons.</figcaption></figure>
+<h2>The three catches</h2>
+<p><b>1. It is in ruins.</b> The buildings are in a ruinous state. Only two keep part of their roof; the rest need a full rebuild. Inside there are old built-in cupboards and a bread oven, but you are buying stone walls and potential, not homes you can move into.</p>
+<p><b>2. You cannot drive to the door.</b> Access is on foot. A 4x4 can get to about 500 m from the houses, and the old track into the hamlet needs repairing. Think about building materials, deliveries and winter before you budget.</p>
+<p><b>3. No mortgage.</b> The listing states that a mortgage is not possible, so you need to pay in cash, and fund the rebuild the same way or with a separate loan.</p>
+<div class="box"><p><b>Looking for something easier?</b> Tell us your budget and we will look for homes you can live in from day one, in villages and towns with services. <a href="/properties/#request">Tell us what you need →</a></p></div>
+<h2>What to check before you buy a hamlet like this</h2>
+<ul><li><b>Land classification.</b> Ask the town hall (ayuntamiento) whether the land is urban, rustic or protected, and whether the ruins can be rebuilt as homes or a rural tourism business. This decides what the hamlet is really worth.</li>
+<li><b>Land registry and cadastre.</b> Request a nota simple from the Land Registry and check that the plots and buildings match the cadastre (Catastro).</li>
+<li><b>Water, power and waste water.</b> The listing does not mention supplies. Get quotes for a connection, a well or solar power, and a septic system.</li>
+<li><b>Access rights.</b> Confirm who owns the track and whether you have a legal right of way.</li>
+<li><b>Real total cost.</b> Add taxes and fees to the price with our <a href="/buyers-guide/purchase-cost-calculator.html">purchase cost calculator</a>, then add the rebuild budget.</li></ul>
+<figure class="cover"><img src="/img/articles/whole-village-in-asturias-for-28500-euros-waterfall.jpg" alt="Waterfall in a green Spanish forest" loading="lazy"><figcaption>A waterfall in the woods (illustrative). Photo: Manuel Velazquez, CC BY 3.0, Wikimedia Commons.</figcaption></figure>
+<h2>Why western Asturias</h2>
+<p>This corner of Spain is green, quiet and close to the sea. Stone villages with slate roofs, chestnut woods and river valleys run all the way to beaches like Cadavedo, about half an hour's drive from many inland hamlets. Summers are mild and the landscape stays green all year, which is why many buyers from the UK and northern Europe look here instead of the costas.</p>
+<figure class="cover"><img src="/img/articles/whole-village-in-asturias-for-28500-euros-cadavedo-beach.jpg" alt="Cadavedo beach in Asturias under a blue sky" loading="lazy"><figcaption>Cadavedo beach, Asturias. Photo: Adbar, CC BY-SA 3.0, Wikimedia Commons.</figcaption></figure>
+<h2>Is it a good deal?</h2>
+<p>It can be, for the right buyer: someone with cash, time, a builder they trust and a clear plan, for example a rural retreat or a family project. For most people moving to Spain, a ready-to-live home in a small town costs a little more but gives you a doctor, shops and a train station from the first day.</p>
+<p>Read more: <a href="/guides/green-spain-for-brits-who-dont-want-the-costas.html">Green Spain for Brits who don't want the costas</a>.</p>
+<!--CLOSER-->""",
+  faq=[("How much does the Asturian hamlet cost?", "€28,500 for 7 to 8 stone houses, about 13 buildings and 20,917 m² of land, according to the listing."),
+       ("Can foreigners buy a village in Spain?", "Yes. Spain has no restriction on foreigners buying property; you need an NIE tax number and a Spanish bank account."),
+       ("Can you get a mortgage for it?", "No. The listing says a mortgage is not possible, so it is a cash purchase."),
+       ("Can you drive to the hamlet?", "No. A 4x4 reaches about 500 m from the houses; the rest is on foot until the old track is repaired.")],
+  sources=[("Aldea en venta con finca de 2,1 ha y 7 casas de piedra a reformar, occidente de Asturias – Aldeas Abandonadas", "https://www.aldeasabandonadas.com/venta/venta-de-aldeas/venta-de-aldeas-asturias/aldea-en-venta-con-finca-con-arboles-autoctonos-de-2-1-ha-y-7-casas-de-piedra-a-reformar-occindente-de-asturias-en-entorno-natural-y-con-encanto-28-500eur.html"),
+           ("Una aldea asturiana con 7 casas en ruinas se vende por 28.500 € – El Confidencial Digital, 7 December 2026", "https://www.elconfidencialdigital.com/vivir/aldea-asturiana-7-casas-ruinas-vende-28500/202612071417301509111.html")]
+          + BASE_SOURCES),
+
 dict(slug="spain-new-government-housing-plans-foreign-buyers", country=C, topic="cost", mins=6,
   kicker=TOPICS["cost"], title="Spain's New Government Housing Plans: What Buyers Need to Know",
   h1="Spain's new government: what its housing plans could mean for foreign buyers",
