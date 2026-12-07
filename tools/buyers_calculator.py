@@ -13,7 +13,7 @@ REGIONS = [
     ("Murcia", 7.75),
     ("Valencia region (Valencia, Alicante, Castellón)", 9),
 ]
-RATES = {"GBP": 0.83504, "USD": 1.0957, "CAD": 1.5608, "AUD": 1.6431, "NZD": 1.9990}  # ECB reference rates, 27 Nov 2026
+RATES = {"GBP": 0.83413, "USD": 1.0801, "CAD": 1.5412, "AUD": 1.6444, "NZD": 2.0117}  # ECB reference rates, 4 Dec 2026
 
 CALC = """
 <style>
@@ -40,7 +40,7 @@ CALC = """
 <p style="font-size:13px;color:var(--muted)" id="cn"></p>
 </div>
 <script>(function(){
-var R=%RATES%,S={GBP:"£",USD:"US$",CAD:"C$",AUD:"A$",NZD:"NZ$"},D="27 November 2026";
+var R=%RATES%,S={GBP:"£",USD:"US$",CAD:"C$",AUD:"A$",NZD:"NZ$"},D="4 December 2026";
 try{fetch("https://api.frankfurter.dev/v1/latest?base=EUR&symbols=GBP,USD,CAD,AUD,NZD").then(function(r){return r.json()}).then(function(j){if(j&&j.rates){R=j.rates;D=j.date;run()}}).catch(function(){})}catch(e){}
 function eur(n){return "€"+Math.round(n).toLocaleString("en-GB")}
 function fx(n,c){return c==="EUR"?"":" ("+S[c]+Math.round(n*R[c]).toLocaleString("en-GB")+")"}
@@ -84,7 +84,7 @@ dict(slug="purchase-cost-calculator", kicker="Buyers guide · Calculator", mins=
 <li><b>Notary and land registry:</b> regulated fees, {F('notary_registry')}.</li>
 <li><b>Lawyer or gestoría:</b> optional, but most buyers from abroad use one. Ask for a written quote and add it above.</li></ul>
 <h2>And our fee?</h2>
-<p>If you use our personal shopper service, you only pay if you buy: <b>half of the saving we negotiate on the advertised price, VAT included, with a minimum of €605</b>. If we get a €60,000 flat down to €54,000, the price falls by €6,000, our fee is €3,000 and you are still €3,000 better off, even before tax: the transfer tax is also lower on the lower price. <a href="/buyers-guide/how-we-work.html">How our fee works</a>.</p>
+<p>If you use our personal-shopper service, you only pay if you buy: <b>half of the saving we negotiate on the advertised price, VAT included, with a minimum of €605</b>. If we get a €60,000 flat down to €54,000, the price falls by €6,000, our fee is €3,000 and you are still €3,000 better off, even before tax: the transfer tax is also lower on the lower price. <a href="/buyers-guide/how-we-work.html">How our fee works</a>.</p>
 <p>Not included: a mortgage (the bank pays most of its costs), moving, furniture and any work on the home. After you buy, you also pay a yearly local tax (IBI) and, if you live abroad, a yearly non-resident tax. <a href="/buyers-guide/buying-costs-and-taxes.html">See all the taxes explained</a>.</p>
 {FORM}""",
   faq=[("How much tax do I pay to buy a resale home in Spain?", "A regional transfer tax: " + F('itp_regions') + " at the general rate, plus notary and registry fees."),

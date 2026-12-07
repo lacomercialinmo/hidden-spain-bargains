@@ -50,7 +50,7 @@ dict(slug="working-holiday-visa-spain-for-new-zealanders", country=C, topic="vis
 
 dict(slug="brown-bears-and-birch-forests", country=C, topic="life", img="nature", mins=5,
   kicker=TOPICS["life"], title="Brown Bears and Birch Forests: Wild Spain for Kiwis",
-  h1="Brown bears and birch forests: the wild Spain",
+  h1="Brown bears and birch forests: wild Spain",
   desc="New Zealand has no large native mammals. North-west Spain has brown bears and capercaillie. Where to see them, and where to live.",
   lead="New Zealand's wildlife is famous for its birds. In the mountains of north-west Spain, you share the valleys with the Cantabrian brown bear.",
   body=f"""<h2>The bears of the Cantabrian Mountains</h2>

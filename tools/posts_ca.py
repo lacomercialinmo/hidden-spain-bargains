@@ -25,7 +25,7 @@ dict(slug="moving-to-spain-from-canada-2026", country=C, topic="visas", pillar=T
 dict(slug="from-toronto-to-castellon", country=C, topic="cost", mins=6,
   kicker=TOPICS["cost"], title="From Toronto to Castellón: Trading Stress for the Sea",
   h1="From Toronto to Castellón: trading stress for the Mediterranean",
-  desc="A Toronto home averages over C$1 million. On Spain's Castellón coast, homes average about €1,520/m², with mild winters and warm seas.",
+  desc="A Toronto home averages about C$1 million. On Spain's Castellón coast, homes average about €1,520/m², with mild winters and warm seas.",
   lead=f"You work hard, you pay a fortune and you still feel you're running to stand still. The average home in the Greater Toronto Area sells for {F('price_toronto')}. On the Mediterranean coast of Castellón, homes average {F('cs_price_prov')}.",
   body=f"""<h2>A different kind of rich</h2>
 <p>Some of the happiest people we know left big, expensive cities for smaller places where life is slower. Castellón is that kind of place: a Mediterranean province between Valencia and Barcelona, with beaches, orange groves, mountain villages inland and a calm provincial capital.</p>

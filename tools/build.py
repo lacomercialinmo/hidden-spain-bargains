@@ -220,7 +220,7 @@ def properties_index():
             f'<select name="province" aria-label="Province"><option value="">All provinces</option>{prov_opts}</select>'
             f'<select name="town" aria-label="Town"><option value="">All towns</option>{town_opts}</select>'
             f'<select name="type" aria-label="Type"><option value="">All types</option>{type_opts}</select>'
-            '<select name="status" aria-label="Status"><option value="">All status</option><option>For sale</option><option>Reserved</option></select>'
+            '<select name="status" aria-label="Status"><option value="">Any status</option><option>For sale</option><option>Reserved</option></select>'
             '<select name="beds" aria-label="Bedrooms"><option value="">Bedrooms</option><option value="1">1+</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option></select>'
             '<select name="baths" aria-label="Bathrooms"><option value="">Bathrooms</option><option value="1">1+</option><option value="2">2+</option></select>'
             f'<select name="pmin" aria-label="Min. price"><option value="">Min. price</option>{pm}</select>'

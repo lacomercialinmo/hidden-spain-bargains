@@ -43,7 +43,7 @@ dict(slug="remote-work-in-spain-on-us-income", country=C, topic="work", img="nat
   desc="Keep your US remote job and live in Spain: digital nomad visa income for 2026, the 20% rule, time zones and the US tax filing you can't skip.",
   lead=f"With the Spanish digital nomad visa you can live in Spain and keep working for a US company. You need {F('dnv_income')}.",
   body=f"""<h2>The visa</h2>
-<p>You need {F('dnv_income')}. You also need a degree or proven experience in your field, and a letter from your employer or contracts with your clients.</p>
+<p>Besides that income, you need a degree or proven experience in your field, and a letter from your employer or contracts with your clients.</p>
 <h2>Time zones</h2>
 <p>For most of the year Spain is six hours ahead of New York and nine ahead of California. Many remote workers in Spain work mornings for themselves and afternoons and evenings overlapping US hours.</p>
 <h2>Taxes</h2>
@@ -61,7 +61,7 @@ dict(slug="early-retirement-in-spain-for-americans", country=C, topic="retire", 
   desc="Retire early in Spain on savings or a pension: the non-lucrative visa, private health insurance and a home bought outright in the mountains.",
   lead=f"If you want to stop working and live on savings or a pension, the non-lucrative visa is the usual route. You need {F('nlv_income')}.",
   body=f"""<h2>The non-lucrative visa</h2>
-<p>You need {F('nlv_income')}. You also need private health insurance and a clean criminal record. After five years of legal residence you can apply for long-term residence.</p>
+<p>Besides that income, you need private health insurance and a clean criminal record. After five years of legal residence you can apply for long-term residence.</p>
 <h2>Make your money last</h2>
 <p>The biggest cost in retirement is housing. With homes in Villablino at around {F('price_villablino')}, many retirees buy outright and live without rent or a mortgage.</p>
 <h2>Healthcare</h2>
