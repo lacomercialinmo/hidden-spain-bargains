@@ -30,7 +30,7 @@ dict(slug="retire-in-spain-on-a-uk-state-pension", country=C, topic="retire", im
   desc="How British pensioners retire to Spain in 2026: the non-lucrative visa, S1 healthcare, pension uprating and a home bought outright in a quiet mountain town.",
   lead=f"Retiring to Spain is still very possible after Brexit. {Fc('uk_pension_uprated')}, and {F('uk_s1')}.",
   body=f"""<h2>Step 1: the non-lucrative visa</h2>
-<p>This is the visa for people who will not work in Spain. You need {F('nlv_income')}. A State Pension on its own is often not enough, but most retirees combine it with a workplace or private pension, or savings.</p>
+<p>This is the visa most retirees use. You need {F('nlv_income')}. A State Pension on its own is often not enough, but most retirees combine it with a workplace or private pension, or savings.</p>
 <h2>Step 2: healthcare with the S1</h2>
 <p>{Fc('uk_s1')}. Before you reach State Pension age, plan for private health insurance.</p>
 <h2>Step 3: a home with no mortgage</h2>
@@ -80,7 +80,7 @@ dict(slug="work-remotely-from-spain-for-a-uk-company", country=C, topic="work", 
   desc="Keep your UK job and live in the Spanish mountains: the digital nomad visa, the income you need in 2026, internet and time zone.",
   lead=f"The Spanish digital nomad visa lets you live in Spain while you work for a UK employer or clients. You need {F('dnv_income')}.",
   body=f"""<h2>Who the visa is for</h2>
-<p>Employees of foreign companies and freelancers with foreign clients. Most of your work must come from outside Spain: {F('dnv_income')}.</p>
+<p>Employees of foreign companies and freelancers with foreign clients. You need {F('dnv_income')}.</p>
 <h2>Time zone</h2>
 <p>Spain is one hour ahead of the UK all year, so your working day lines up almost exactly with your colleagues'.</p>
 <h2>Internet in the mountains</h2>
@@ -104,7 +104,7 @@ dict(slug="green-spain-for-brits-who-dont-want-the-costas", country=C, topic="li
 <h2>Winter sports and walking</h2>
 <p>Leitariegos ski resort is about 15 km from Villablino, and trails start from the villages of the valley.</p>
 {villablino()}""",
-  faq=[("Is north-west Spain rainy?", "It is greener and wetter than southern Spain: " + F('vb_climate') + "."),
+  faq=[("Is north-west Spain rainy?", "Yes, it is greener and wetter than southern Spain, especially outside the summer months, which are drier: " + F('vb_climate') + "."),
        ("Are there bears near Villablino?", "Yes, in the surrounding mountains, not in town.")],
   sources=src("vb_climate", "somiedo") + BASE_SOURCES),
 ]

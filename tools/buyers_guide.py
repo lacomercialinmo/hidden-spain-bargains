@@ -68,7 +68,7 @@ dict(
 <p>If you sell while you are a non-resident, {F('sale_withholding')}. It is an advance payment towards your capital gains tax, and you can claim back any excess. The seller also usually pays the municipal plusvalía tax.</p>
 """,
   faq=[("What is the transfer tax in Castile and León?", Fc("itp_cyl") + " for resale homes, with reduced rates for some main-home buyers."),
-       ("Do non-residents pay tax on a home they don't rent out?", "Yes. " + Fc("irnr_imputed") + ", filed on Modelo 210."),
+       ("Do non-residents pay tax on a home they don't rent out?", "Yes. They pay " + F("irnr_imputed") + ", filed on Modelo 210."),
        ("What happens when a non-resident sells?", "The buyer withholds 3% of the price and pays it to the Spanish tax office as an advance on the seller's capital gains tax.")],
   sources=src("itp_cyl", "irnr_imputed", "sale_withholding"),
 ),

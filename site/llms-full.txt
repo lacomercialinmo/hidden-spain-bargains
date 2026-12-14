@@ -1,6 +1,6 @@
 # Hidden Spain Bargains — full text
 
-> All guides, buyers-guide pages and area guides as plain text. Figures last checked 7 December 2026; each page lists its sources at https://hiddenspainbargains.netlify.app.
+> All guides, buyers-guide pages and area guides as plain text. Figures last checked 14 December 2026; each page lists its sources at https://hiddenspainbargains.netlify.app.
 
 ---
 # Living in Palencia
@@ -2021,7 +2021,7 @@ URL: https://hiddenspainbargains.netlify.app/buyers-guide/purchase-cost-calculat
 
 Buyers guide · Calculator
 How much does it really cost to buy a home in Spain? On a resale home in Spain you pay the price plus a regional transfer tax (from 6% in the Madrid region to 10% in Catalonia) plus notary and land registry fees, about €480 together on a €100,000 home and about €625 on a €200,000 home under the official fee scales, plus copies, so the final bill is usually a little higher. Enter a price below to see the total in your own currency.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 2 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 2 min read
 
 Price of the home (€)
 
@@ -2051,7 +2051,7 @@ Send us the town or the listing and we will check the real costs for that home: 
 
 Company
 
-I agree that my details are used to answer this request, as explained in the privacy policy .
+I agree to my details being used to answer this request, as explained in the privacy policy .
 Check the costs for me
 
 ## Frequently asked questions
@@ -2080,7 +2080,7 @@ URL: https://hiddenspainbargains.netlify.app/buyers-guide/how-we-work.html
 
 Buyers guide
 How our home search works We work for the buyer, not the seller. We find the home, explain the area and negotiate the price for you, and you only pay us if you buy.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 4 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 4 min read
 A property shopper showing a home to clients abroad on a video call. AI-generated illustration.
 
 ## What we do for you
@@ -2138,7 +2138,7 @@ URL: https://hiddenspainbargains.netlify.app/buyers-guide/buying-costs-and-taxes
 
 Buyers guide · Tax in Spain
 Buying a home in Spain: costs and taxes for foreigners When you buy a resale home in Castile and León you pay a transfer tax of 8% (10% on the part of the price above €250,000), plus notary and land registry fees. After that, owners pay a yearly local tax, and non-residents also file a yearly income tax return.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 8 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 8 min read
 A purchase contract, keys, a calculator and euro notes on a table. AI-generated illustration.
 Quick answer: budget the price of the home plus roughly 10% for taxes and fees when you buy. In Castile and León, where Villablino is, most of that is the transfer tax (ITP) of 8% (10% on the part of the price above €250,000). Work out your total in pounds, dollars or euros with our calculator .
 
@@ -2164,7 +2164,7 @@ New homes bought from a developer pay VAT instead of ITP, plus stamp duty (AJD) 
 
 IBI: a yearly municipal tax on the cadastral value; the rate depends on the town hall. In small towns it is usually modest. We ask the seller for the last receipt so you know the figure.
 
-Non-resident income tax: if you do not live in Spain, you pay a yearly tax on the home even if you don't rent it out: 1.1% of the cadastral value (2% if the town's values have not been revised since 2012), taxed at 19% for EU/EEA residents or 24% for everyone else. It is filed on form Modelo 210.
+Non-resident income tax: if you do not live in Spain, you pay a yearly tax on the home even if you don't rent it out: 19% (EU/EEA residents) or 24% (everyone else) of a deemed income equal to 1.1% of the cadastral value (2% if the town's values have not been revised since 2012). It is filed on form Modelo 210.
 
 Rental income: if you rent the home out, non-residents pay tax on that income too (19% or 24%).
 
@@ -2181,7 +2181,7 @@ What is the transfer tax in Castile and León?
 8% (10% on the part of the price above €250,000) for resale homes, with reduced rates for some main-home buyers.
 
 Do non-residents pay tax on a home they don't rent out?
-Yes. 1.1% of the cadastral value (2% if the town's values have not been revised since 2012), taxed at 19% for EU/EEA residents or 24% for everyone else, filed on Modelo 210.
+Yes. They pay 19% (EU/EEA residents) or 24% (everyone else) of a deemed income equal to 1.1% of the cadastral value (2% if the town's values have not been revised since 2012), filed on Modelo 210.
 
 What happens when a non-resident sells?
 The buyer withholds 3% of the price and pays it to the Spanish tax office as an advance on the seller's capital gains tax.
@@ -2198,7 +2198,7 @@ URL: https://hiddenspainbargains.netlify.app/buyers-guide/visas-to-live-in-spain
 
 Buyers guide · Visas
 Visas to live in Spain in 2026 Buying a home in Spain does not give you the right to live here. If you are not an EU citizen you need a visa, and the three most used ones are the digital nomad visa, the non-lucrative visa and the working holiday visa.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 7 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 7 min read
 Passports from several countries next to a map of Spain. AI-generated illustration.
 Quick answer: remote workers usually choose the digital nomad visa (an income of €2,849 a month for a single applicant in 2026, which is 200% of the Spanish minimum wage, and no more than 20% of the work for Spanish clients). Retirees and people living on savings usually choose the non-lucrative visa (€28,800 a year for the main applicant in 2026, which is 400% of the IPREM index, plus €7,200 for each family member, and you cannot work in Spain). Young Australians, New Zealanders and Canadians can use the working holiday visa (ages 18–30 for Australians and New Zealanders, 18–35 for Canadians), which gives up to 12 months of living and working in Spain.
 
@@ -2245,7 +2245,7 @@ URL: https://hiddenspainbargains.netlify.app/buyers-guide/buying-from-abroad.htm
 
 Buyers guide · Remote purchase
 How to buy a home in Spain from abroad You can buy a home in Spain without being here for every step. You need a Spanish tax number (NIE), a way to see the home, and someone to sign for you at the notary if you can't come.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 5 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 5 min read
 A couple signing documents at home while viewing a Spanish property online. AI-generated illustration.
 
 ## 1. Get your NIE
@@ -2292,12 +2292,12 @@ URL: https://hiddenspainbargains.netlify.app/guides/moving-to-spain-from-austral
 
 Visas & paperwork
 Moving to Spain from Australia: where to start You grew up a long way from everything. Spain puts you in the middle of it: Europe's history, food and cities a short trip away, and homes that cost a fraction of an Australian median of A$867,834 (national median dwelling value, November 2026).
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 7 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 7 min read
 A traveller holding her passport in a Spanish old-town square. AI-generated illustration. Quick answer: under 31, the working holiday visa gives up to 12 months of living and working in Spain. Remote workers use the digital nomad visa (an income of €2,849 a month for a single applicant in 2026, which is 200% of the Spanish minimum wage, and no more than 20% of the work for Spanish clients); retirees and savers the non-lucrative visa (€28,800 a year for the main applicant in 2026, which is 400% of the IPREM index, plus €7,200 for each family member, and you cannot work in Spain).
 
 ## What your money buys
 
-Place Typical home price Australia (national median dwelling) A$867,834 (national median dwelling value, November 2026) Spain (average) €2,512/m² (average, Q3 2026) Villablino, León €541/m² (median, November 2026) Our 3-bedroom, 74 m² flat in Villablino €42,000 for the whole home
+Place Typical home price Australia (national median dwelling) A$867,834 (national median dwelling value, November 2026) Spain (average) €2,512/m² (average, Q3 2026) Villablino, León €621/m² (average, November 2026) Our 3-bedroom, 74 m² flat in Villablino €42,000 for the whole home
 
 Real example · for sale now 3-bedroom, 74 m² flat in Villablino €42,000 South-facing · furnished · UNESCO valley. See the home →
 ## Your visa options
@@ -2313,14 +2313,14 @@ Non-lucrative visa: €28,800 a year for the main applicant in 2026, which is 40
 Everyone knows Barcelona and the beaches. Fewer people know the green north-west: Templar castles, Roman gold mines, wine valleys and mountains with brown bears. Start with Ponferrada .
 
 ## Once the visa is sorted: where to live
-Many people choose a big city first and regret the rent. Villablino, in the Laciana Valley, a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, has fibre internet, a health centre, schools and two airports within reach, with homes around €541/m² (median, November 2026). See the homes we have selected or read our full guide to Villablino .
+Many people choose a big city first and regret the rent. Villablino, in the Laciana Valley, a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, has fibre internet, a health centre, schools and two airports within reach, with homes around €621/m² (average, November 2026). See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 Can Australians work in Spain?
 Yes, Australians aged 18–30 can use the working holiday visa; others can work remotely for foreign clients on the digital nomad visa.
 
 How much is a home in Spain compared with Australia?
-In Australia it is A$867,834 (national median dwelling value, November 2026); in Villablino homes cost around €541/m² (median, November 2026).
+In Australia it is A$867,834 (national median dwelling value, November 2026); in Villablino homes cost around €621/m² (average, November 2026).
 
 ## Sources
 Working Holiday Visa Spain – Immigration Lawyers Spain
@@ -2338,8 +2338,8 @@ URL: https://hiddenspainbargains.netlify.app/guides/priced-out-in-australia-own-
 
 Cost of living & homes
 Priced out in Australia? You can still own a home Rate rises, auctions you can't win, a deposit that keeps moving away. The typical Australian home is now worth A$867,834 (national median dwelling value, November 2026). Owning a home doesn't have to be a lifetime project.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 5 min read
-A young couple with the keys to a stone house in a Spanish mountain village. AI-generated illustration. Place Typical home price Australia (national median dwelling) A$867,834 (national median dwelling value, November 2026) Spain (average, per m²) €2,512/m² (average, Q3 2026) Villablino (per m²) €541/m² (median, November 2026) Our 3-bedroom, 74 m² flat in Villablino €42,000 for the whole home
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 5 min read
+A young couple with the keys to a stone house in a Spanish mountain village. AI-generated illustration. Place Typical home price Australia (national median dwelling) A$867,834 (national median dwelling value, November 2026) Spain (average, per m²) €2,512/m² (average, Q3 2026) Villablino (per m²) €621/m² (average, November 2026) Our 3-bedroom, 74 m² flat in Villablino €42,000 for the whole home
 
 ## A real example
 
@@ -2351,7 +2351,7 @@ Real example · for sale now 3-bedroom, 74 m² flat in Villablino €42,000 Sout
 In Spain you negotiate. That is our job: we talk to the seller in Spanish and push the price down for you.
 
 ## What your money buys in Villablino
-In Villablino, in León's Laciana Valley, homes cost around €541/m² (median, November 2026), against €2,512/m² (average, Q3 2026) for Spain as a whole. Our current listing is a 3-bedroom, 74 m² flat at €42,000, furnished and south-facing. See it here or read our full guide to Villablino .
+In Villablino, in León's Laciana Valley, homes cost around €621/m² (average, November 2026), against €2,512/m² (average, Q3 2026) for all homes in Spain. Our current listing is a 3-bedroom, 74 m² flat at €42,000, furnished and south-facing. See it here or read our full guide to Villablino .
 
 ## Frequently asked questions
 What is Australia's median home value?
@@ -2374,7 +2374,7 @@ URL: https://hiddenspainbargains.netlify.app/guides/working-holiday-visa-spain-f
 
 Visas & paperwork
 Spain's working holiday visa for Australians If you are an Australian aged 18 to 30, you can get up to 12 months of living and working in Spain. It's the gap year that turns into a plan.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 5 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 5 min read
 A young man working on a laptop at a café terrace in a sunny Spanish square. AI-generated illustration.
 ## The basics
 
@@ -2392,7 +2392,7 @@ Look at homes and talk to locals about prices.
 To stay, move on to the digital nomad visa (an income of €2,849 a month for a single applicant in 2026, which is 200% of the Spanish minimum wage, and no more than 20% of the work for Spanish clients) or the non-lucrative visa.
 
 ## Once the visa is sorted: where to live
-Many people choose a big city first and regret the rent. Villablino, in the Laciana Valley, a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, has fibre internet, a health centre, schools and two airports within reach, with homes around €541/m² (median, November 2026). See the homes we have selected or read our full guide to Villablino .
+Many people choose a big city first and regret the rent. Villablino, in the Laciana Valley, a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, has fibre internet, a health centre, schools and two airports within reach, with homes around €621/m² (average, November 2026). See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 What is the age limit for Australians?
@@ -2415,7 +2415,7 @@ URL: https://hiddenspainbargains.netlify.app/guides/ponferrada-templar-city-of-h
 
 Nature & lifestyle
 Ponferrada: a Templar city for people who love history Some places have stories older than whole countries. In Ponferrada, the Knights Templar built one of Spain's great castles. Pilgrims on the Camino de Santiago still walk past its walls.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 6 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 6 min read
 The Templar castle of Ponferrada under a blue sky. AI-generated illustration.
 ## A castle that is the city's heart
 
@@ -2432,7 +2432,7 @@ Ponferrada has 63,186 residents (INE, 2025), the region's reference hospital (Ho
 
 ## Mountains next door
 
-An hour from Ponferrada, Villablino sits in a UNESCO Biosphere Reserve with homes around €541/m² (median, November 2026). City life and mountain life, a short drive apart.
+An hour from Ponferrada, Villablino sits in a UNESCO Biosphere Reserve with homes around €621/m² (average, November 2026). City life and mountain life, a short drive apart.
 
 See our homes in León province .
 
@@ -2460,7 +2460,7 @@ URL: https://hiddenspainbargains.netlify.app/guides/living-in-the-middle-of-euro
 
 Nature & lifestyle
 From the edge of the world to the middle of Europe From Australia, Europe is a 20-hour journey. From Spain, it's a weekend. Living here changes what a holiday means.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 4 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 4 min read
 A family with suitcases watching a high-speed train arrive at a Spanish station. AI-generated illustration.
 ## Connected, even from the mountains
 
@@ -2473,10 +2473,10 @@ Spain runs on Central European Time, so calls with friends in London, Paris or B
 
 ## A base that costs little
 
-With homes in Villablino around €541/m² (median, November 2026), you can own your base in Europe outright and spend on travel instead of rent.
+With homes in Villablino around €621/m² (average, November 2026), you can own your base in Europe outright and spend on travel instead of rent.
 
 ## Living here, not just visiting
-Villablino sits at about 1,015 m in a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, with trails from every village and Leitariegos ski resort about 15 km away. It is a real town of 7,585 residents (INE, 2025), with fibre internet and services, and homes around €541/m² (median, November 2026). See the homes we have selected or read our full guide to Villablino .
+Villablino sits at about 1,015 m in a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, with trails from every village and Leitariegos ski resort about 15 km away. It is a real town of 7,585 residents (INE, 2025), with fibre internet and services, and homes around €621/m² (average, November 2026). See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 What is the time difference between Spain and Sydney?
@@ -2498,7 +2498,7 @@ URL: https://hiddenspainbargains.netlify.app/guides/christmas-in-the-snow-season
 
 Nature & lifestyle
 Christmas in the snow: the seasons, the other way round You've seen it on cards all your life. In the mountains of north-west Spain, Christmas really can be white, and summer arrives in July.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 4 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 4 min read
 A family building a snowman in a snowy Spanish mountain village. AI-generated illustration.
 ## Winter
 
@@ -2514,7 +2514,7 @@ At about 1,015 m above sea level, summer days are warm and nights cool. Rivers, 
 Green spring meadows, golden autumn birch forests, snow in winter. The valley is a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003.
 
 ## Living here, not just visiting
-Villablino sits at about 1,015 m in a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, with trails from every village and Leitariegos ski resort about 15 km away. It is a real town of 7,585 residents (INE, 2025), with fibre internet and services, and homes around €541/m² (median, November 2026). See the homes we have selected or read our full guide to Villablino .
+Villablino sits at about 1,015 m in a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, with trails from every village and Leitariegos ski resort about 15 km away. It is a real town of 7,585 residents (INE, 2025), with fibre internet and services, and homes around €621/m² (average, November 2026). See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 Does it snow at Christmas in Villablino?
@@ -2537,14 +2537,14 @@ URL: https://hiddenspainbargains.netlify.app/guides/moving-to-spain-from-canada-
 
 Visas & paperwork
 Moving to Spain from Canada: your three ways in Canadians have one advantage most people don't: a working holiday visa open until age 35. After that, the digital nomad and non-lucrative visas cover most people.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 7 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 7 min read
 A couple with a suitcase and passport walking down a flower-filled street in a Spanish old town. AI-generated illustration. Quick answer: under 36, the working holiday visa gives you up to 12 months of living and working in Spain. Remote workers use the digital nomad visa (an income of €2,849 a month for a single applicant in 2026, which is 200% of the Spanish minimum wage, and no more than 20% of the work for Spanish clients). Retirees use the non-lucrative visa (€28,800 a year for the main applicant in 2026, which is 400% of the IPREM index, plus €7,200 for each family member, and you cannot work in Spain).
 
 ## Why Canadians are looking at Spain
 
 You have probably done the maths many times. The national average home in Canada sells for C$678,584 (national average sale price, October 2026), and in the Greater Toronto Area the average is C$991,853 (GTA average selling price, November 2026). In Spain, a whole apartment in a mountain town can cost less than a down payment back home.
 
-Place Typical home price Canada (national average) C$678,584 (national average sale price, October 2026) Greater Toronto Area (average) C$991,853 (GTA average selling price, November 2026) Spain (average) €2,512/m² (average, Q3 2026) Villablino, León €541/m² (median, November 2026) Our 3-bedroom, 74 m² apartment in Villablino €42,000 for the whole home
+Place Typical home price Canada (national average) C$678,584 (national average sale price, October 2026) Greater Toronto Area (average) C$991,853 (GTA average selling price, November 2026) Spain (average) €2,512/m² (average, Q3 2026) Villablino, León €621/m² (average, November 2026) Our 3-bedroom, 74 m² apartment in Villablino €42,000 for the whole home
 
 Real example · for sale now 3-bedroom, 74 m² apartment in Villablino €42,000 South-facing · furnished · UNESCO valley. See the home →
 ## The three routes
@@ -2556,7 +2556,7 @@ Digital nomad visa: keep your Canadian job or clients. You need an income of €
 Non-lucrative visa: for living on savings or a pension. You need €28,800 a year for the main applicant in 2026, which is 400% of the IPREM index, plus €7,200 for each family member, and you cannot work in Spain.
 
 ## Once the visa is sorted: where to live
-Many people choose a big city first and regret the rent. Villablino, in the Laciana Valley, a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, has fibre internet, a health centre, schools and two airports within reach, with homes around €541/m² (median, November 2026). See the homes we have selected or read our full guide to Villablino .
+Many people choose a big city first and regret the rent. Villablino, in the Laciana Valley, a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, has fibre internet, a health centre, schools and two airports within reach, with homes around €621/m² (average, November 2026). See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 Can Canadians work in Spain?
@@ -2566,7 +2566,7 @@ What is the age limit for the Spanish working holiday visa for Canadians?
 35.
 
 How much is a home in Villablino?
-Around €541/m² (median, November 2026).
+Around €621/m² (average, November 2026).
 
 ## Sources
 Working Holiday Visa Spain – Immigration Lawyers Spain
@@ -2585,7 +2585,7 @@ URL: https://hiddenspainbargains.netlify.app/guides/from-toronto-to-castellon.ht
 
 Cost of living & homes
 From Toronto to Castellón: trading stress for the Mediterranean You work hard, you pay a fortune and you still feel you're running to stand still. The average home in the Greater Toronto Area sells for C$991,853 (GTA average selling price, November 2026). On the Mediterranean coast of Castellón, homes average €1,521/m² (average, Q3 2026), the lowest of the three Valencian provinces, against €1,965 in Valencia and €2,403 in Alicante.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 6 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 6 min read
 A man walking barefoot along a sunny Mediterranean beach lined with palm trees. AI-generated illustration.
 ## A different kind of rich
 
@@ -2630,7 +2630,7 @@ URL: https://hiddenspainbargains.netlify.app/guides/youth-mobility-visa-spain-fo
 
 Visas & paperwork
 Spain's working holiday visa for Canadians: a year to try a new life If you are Canadian and 35 or younger, you hold a rare key: up to 12 months of living and working in Spain. It is the easiest way to test a new life before you commit.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 5 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 5 min read
 A smiling student showing her passport and visa in a Spanish university courtyard. AI-generated illustration.
 ## Who can apply
 
@@ -2650,7 +2650,7 @@ If you fall in love with Spain, you can move on to the digital nomad visa (an in
 Snow, mountains and lakes feel like home, but with a Spanish rhythm. Leitariegos ski resort is about 15 km from Villablino.
 
 ## Once the visa is sorted: where to live
-Many people choose a big city first and regret the rent. Villablino, in the Laciana Valley, a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, has fibre internet, a health centre, schools and two airports within reach, with homes around €541/m² (median, November 2026). See the homes we have selected or read our full guide to Villablino .
+Many people choose a big city first and regret the rent. Villablino, in the Laciana Valley, a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, has fibre internet, a health centre, schools and two airports within reach, with homes around €621/m² (average, November 2026). See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 What is the age limit for Canadians?
@@ -2673,7 +2673,7 @@ URL: https://hiddenspainbargains.netlify.app/guides/trade-canadian-winters-for-s
 
 Nature & lifestyle
 Trade Canadian winters for Spanish ones You don't want to give up winter, just the brutal part of it. In Villablino, in the mountains of north-west Spain, the climate has average highs of about 7°C in January and 28°C in July, with drier summers (approximate model averages).
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 5 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 5 min read
 A couple enjoying coffee on a sunny winter day in a Spanish main square with orange trees. AI-generated illustration.
 ## Snow you can enjoy
 
@@ -2689,7 +2689,7 @@ At about 1,015 m above sea level, Villablino stays fresher than the rest of Spai
 On the Mediterranean coast, Castellón has January highs of about 15°C, August highs of about 30°C and around 467 mm of rain in a normal year. Read our Toronto-to-Castellón guide .
 
 ## Living here, not just visiting
-Villablino sits at about 1,015 m in a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, with trails from every village and Leitariegos ski resort about 15 km away. It is a real town of 7,585 residents (INE, 2025), with fibre internet and services, and homes around €541/m² (median, November 2026). See the homes we have selected or read our full guide to Villablino .
+Villablino sits at about 1,015 m in a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, with trails from every village and Leitariegos ski resort about 15 km away. It is a real town of 7,585 residents (INE, 2025), with fibre internet and services, and homes around €621/m² (average, November 2026). See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 Does it snow in Villablino?
@@ -2712,7 +2712,7 @@ URL: https://hiddenspainbargains.netlify.app/guides/work-remotely-from-spain-for
 
 Remote work
 Work remotely from Spain for a Canadian company Your job is already remote. The only thing tying you to an expensive city is habit. With the Spanish digital nomad visa you need an income of €2,849 a month for a single applicant in 2026, which is 200% of the Spanish minimum wage, and no more than 20% of the work for Spanish clients.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 5 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 5 min read
 A woman on a video call from a balcony overlooking a white village and olive-covered hills. AI-generated illustration.
 ## The visa
 
@@ -2732,7 +2732,7 @@ For homes in the smaller villages we check the connection at the exact address b
 If you live in Spain more than 183 days a year you normally become a Spanish tax resident. Plan the move with a cross-border tax adviser.
 
 ## A mountain office with fibre
-Villablino, in a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, has fibre internet in town plus 4G and 5G, a health centre, schools and supermarkets. León Airport is 98 km away and Asturias Airport 153 km, and homes cost around €541/m² (median, November 2026). See the homes we have selected or read our full guide to Villablino .
+Villablino, in a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, has fibre internet in town plus 4G and 5G, a health centre, schools and supermarkets. León Airport is 98 km away and Asturias Airport 153 km, and homes cost around €621/m² (average, November 2026). See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 What is the time difference between Toronto and Spain?
@@ -2754,7 +2754,7 @@ URL: https://hiddenspainbargains.netlify.app/guides/retire-in-spain-from-canada.
 
 Retirement
 Retiring to Spain from Canada You built a life in Canada. Now you can choose where to enjoy it. Sell a home worth around C$678,584 (national average sale price, October 2026), buy one in Spain outright, and keep most of the difference.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 5 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 5 min read
 A retired couple strolling hand in hand past a Romanesque church in a Spanish old town. AI-generated illustration.
 ## The visa
 
@@ -2763,21 +2763,21 @@ The non-lucrative visa is the retirement route. You need €28,800 a year for th
 Real example · for sale now 3-bedroom, 74 m² apartment in Villablino €42,000 South-facing · furnished · UNESCO valley. See the home →
 ## The home
 
-In Villablino homes cost around €541/m² (median, November 2026); in Castellón city, €1,423/m² (average, Q3 2026). Mountains or sea, the maths works.
+In Villablino homes cost around €621/m² (average, November 2026); in Castellón city, €1,423/m² (average, Q3 2026). Mountains or sea, the maths works.
 
 ## Healthcare
 
 Non-lucrative visa applicants need private health insurance with full cover in Spain.
 
 ## A calm place with everything close by
-Villablino has 7,585 residents (INE, 2025), a health centre with an emergency service, pharmacies and shops within walking distance, and Hospital El Bierzo in Ponferrada as its reference hospital. Homes cost around €541/m² (median, November 2026), which lets many retirees buy outright and keep their savings. See the homes we have selected or read our full guide to Villablino .
+Villablino has 7,585 residents (INE, 2025), a health centre with an emergency service, pharmacies and shops within walking distance, and Hospital El Bierzo in Ponferrada as its reference hospital. Homes cost around €621/m² (average, November 2026), which lets many retirees buy outright and keep their savings. See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 What visa do I need to retire in Spain?
 Usually the non-lucrative visa: €28,800 a year for the main applicant in 2026, which is 400% of the IPREM index, plus €7,200 for each family member, and you cannot work in Spain.
 
 How much is a home in Spain?
-In Villablino around €541/m² (median, November 2026); in Castellón city €1,423/m² (average, Q3 2026).
+In Villablino around €621/m² (average, November 2026); in Castellón city €1,423/m² (average, Q3 2026).
 
 ## Sources
 Non-Lucrative Visa 2026 – Pellicer & Heredia
@@ -2794,7 +2794,7 @@ URL: https://hiddenspainbargains.netlify.app/guides/spanish-towns-under-1150-m2-
 
 Cost of living & homes
 7 Spanish towns under €1,150 per m² with a direct train to Madrid These seven Spanish towns have flats for under €1,150 per m², against €2,787/m² for flats in Spain as a whole, and every one has a direct train to Madrid. You get a real town with a station, shops and health services, not an empty village.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 6 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 6 min read
 Quick answer: Bembibre, Puertollano, Linares, Arévalo, Ponferrada, Astorga and Medina del Campo. The fastest link is Medina del Campo, under an hour to Madrid Chamartín, about 48 minutes on the fastest direct trains. The lowest prices are in Bembibre and Puertollano. Want the full cost of buying in one of them? Try our purchase cost calculator , which shows it in your own currency.
 
 ## The seven towns at a glance
@@ -2830,7 +2830,7 @@ A royal market town with a great brick castle, one of Spain's largest main squar
 A price per m² is an average. In every one of these towns you will find flats that need work and others ready to move into. Before you buy, check the building, the community fees and the energy certificate. That is exactly what we do for our clients: we look at the home, the street and the paperwork, and we negotiate the price down.
 
 ## What your money buys in Villablino
-In Villablino, in León's Laciana Valley, homes cost around €541/m² (median, November 2026), against €2,512/m² (average, Q3 2026) for Spain as a whole. Our current listing is a 3-bedroom, 74 m² flat at €42,000, furnished and south-facing. See it here or read our full guide to Villablino .
+In Villablino, in León's Laciana Valley, homes cost around €621/m² (average, November 2026), against €2,512/m² (average, Q3 2026) for all homes in Spain. Our current listing is a 3-bedroom, 74 m² flat at €42,000, furnished and south-facing. See it here or read our full guide to Villablino .
 
 ## Frequently asked questions
 Which Spanish town under €1,150 per m² is closest to Madrid by train?
@@ -2865,8 +2865,8 @@ Rules and figures change. We re-check them every time we update this site, but a
 URL: https://hiddenspainbargains.netlify.app/guides/whole-village-in-asturias-for-28500-euros.html
 
 Cost of living & homes
-A whole village in Asturias for €28,500: what you get, and the three catches A whole hamlet in western Asturias, in green northern Spain, is on sale for €28,500. That buys seven old stone houses, about 13 buildings in total and two plots of land with a river nearby and a waterfall 800 metres away. It is a real bargain on paper, but it comes with three catches you should know before you fall in love with it.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 5 min read
+A whole village in Asturias for €28,500: what you get, and the three catches A whole hamlet in western Asturias, in green northern Spain, is for sale for €28,500. That buys seven or eight old stone houses, about 13 buildings in total and two plots of land with a river nearby and a waterfall 800 metres away. It is a real bargain on paper, but it comes with three catches you should know before you fall in love with it.
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 5 min read
 Stone houses with thatched roofs in Somiedo, Asturias (illustrative). Photo: Ángel M. Felicísimo, CC BY 2.0, Wikimedia Commons. The story: the listing was published by the specialist portal Aldeas Abandonadas and reported by the Spanish press on 6 and 7 December 2026 (reference AAD11-26aldeasturias28). The photos on this page are illustrative: they show the area and similar villages, not the hamlet for sale.
 
 ## What €28,500 buys
@@ -2921,7 +2921,7 @@ It can be, for the right buyer: someone with cash, time, a builder they trust an
 Read more: Green Spain for Brits who don't want the costas .
 
 ## What your money buys in Villablino
-In Villablino, in León's Laciana Valley, homes cost around €541/m² (median, November 2026), against €2,512/m² (average, Q3 2026) for Spain as a whole. Our current listing is a 3-bedroom, 74 m² flat at €42,000, furnished and south-facing. See it here or read our full guide to Villablino .
+In Villablino, in León's Laciana Valley, homes cost around €621/m² (average, November 2026), against €2,512/m² (average, Q3 2026) for all homes in Spain. Our current listing is a 3-bedroom, 74 m² flat at €42,000, furnished and south-facing. See it here or read our full guide to Villablino .
 
 ## Frequently asked questions
 How much does the Asturian hamlet cost?
@@ -2949,8 +2949,8 @@ Rules and figures change. We re-check them every time we update this site, but a
 URL: https://hiddenspainbargains.netlify.app/guides/spain-new-government-housing-plans-foreign-buyers.html
 
 Cost of living & homes
-Spain's new government: what its housing plans could mean for foreign buyers Spain voted on 29 November 2026, and housing is near the top of the new majority's to-do list. The People's Party (PP) won the general election and, together with Vox, holds more than the 176 seats needed for an absolute majority. Alberto Núñez Feijóo is expected to become prime minister, most likely with Vox's support.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 6 min read
+Spain's new government: what its housing plans could mean for foreign buyers Spain voted on 29 November 2026, and housing is near the top of the new majority's to-do list. The People's Party (PP) won the general election and, together with Vox, holds at least the 176 seats needed for an absolute majority. Alberto Núñez Feijóo is expected to become prime minister, most likely with Vox's support.
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 6 min read
 If you are thinking of buying a home in Spain, this matters. Both parties campaigned on lower taxes for buyers, fewer rent rules and tougher action on squatters. One proposal also targets buyers from outside the European Union directly.
 
 The key point first: none of this is law yet. Below is what was promised, what applies today, and how to read it as a foreign buyer.
@@ -3022,7 +3022,7 @@ Prices are the bigger lever. In smaller towns and inland regions, a well-negotia
 Whatever you decide, check the rules on the day you sign. They may change in 2027.
 
 ## What your money buys in Villablino
-In Villablino, in León's Laciana Valley, homes cost around €541/m² (median, November 2026), against €2,512/m² (average, Q3 2026) for Spain as a whole. Our current listing is a 3-bedroom, 74 m² flat at €42,000, furnished and south-facing. See it here or read our full guide to Villablino .
+In Villablino, in León's Laciana Valley, homes cost around €621/m² (average, November 2026), against €2,512/m² (average, Q3 2026) for all homes in Spain. Our current listing is a 3-bedroom, 74 m² flat at €42,000, furnished and south-facing. See it here or read our full guide to Villablino .
 
 ## Frequently asked questions
 Has Spain banned foreigners from buying property?
@@ -3052,7 +3052,7 @@ URL: https://hiddenspainbargains.netlify.app/guides/jesus-calleja-favourite-moun
 
 Nature & lifestyle
 Jesús Calleja's favourite mountain is not in Alaska. It is Peña Ubiña Jesús Calleja is Spain's best-known adventurer and TV explorer, and he has climbed Everest. Asked about his favourite mountain, he did not pick the Himalaya or Alaska. He picked Peña Ubiña (2,417 m, the best-known summit of the Ubiñas massif), on the border between León and Asturias.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 4 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 4 min read
 Peña Ubiña with a dusting of snow above green mountain pastures. The story: on 24 November 2026 the Spanish newspaper OKDIARIO reported that Calleja calls Peña Ubiña his favourite mountain: "No es Alaska, mi montaña favorita es espectacular y maravillosa" ("It's not Alaska, my favourite mountain is spectacular and wonderful"). According to the report, it is where he started climbing as a young man, where his dream of the Himalaya began, and where he still returns after his big expeditions.
 
 ## Where Peña Ubiña is
@@ -3066,10 +3066,10 @@ Yes, but it is a serious day out. The route from Torrebarrio is about 10.5 km th
 
 ## Why this matters if you are thinking of moving here
 
-Babia is the valley next to the Laciana Valley, where Villablino is. That puts one of Spain's most loved mountains a short drive from a real town with fibre internet, a health centre, schools and shops, where homes cost around €541/m² (median, November 2026). Brown bears, golden eagles, the ski slopes at Leitariegos and several Biosphere Reserves are all on the doorstep.
+Babia is the valley next to the Laciana Valley, where Villablino is. That puts one of Spain's most loved mountains a short drive from Villablino. Brown bears, golden eagles, the ski slopes at Leitariegos and several Biosphere Reserves are all on the doorstep.
 
 ## Living here, not just visiting
-Villablino sits at about 1,015 m in a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, with trails from every village and Leitariegos ski resort about 15 km away. It is a real town of 7,585 residents (INE, 2025), with fibre internet and services, and homes around €541/m² (median, November 2026). See the homes we have selected or read our full guide to Villablino .
+Villablino sits at about 1,015 m in a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, with trails from every village and Leitariegos ski resort about 15 km away. It is a real town of 7,585 residents (INE, 2025), with fibre internet and services, and homes around €621/m² (average, November 2026). See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 Who is Jesús Calleja?
@@ -3101,10 +3101,10 @@ URL: https://hiddenspainbargains.netlify.app/guides/moving-to-spain-from-new-zea
 
 Visas & paperwork
 Moving to Spain from New Zealand: a Kiwi's guide Green valleys, mountains, rivers and small towns where people know each other. North-west Spain will feel familiar, except that a home costs a fraction of New Zealand's median of NZ$763,000 (national median price, October 2026).
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 6 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 6 min read
 A couple with backpacks and a New Zealand passport above a Spanish hill village. AI-generated illustration. Quick answer: under 31, the working holiday visa gives up to 12 months of living and working in Spain. Remote workers use the digital nomad visa (an income of €2,849 a month for a single applicant in 2026, which is 200% of the Spanish minimum wage, and no more than 20% of the work for Spanish clients); retirees and savers the non-lucrative visa (€28,800 a year for the main applicant in 2026, which is 400% of the IPREM index, plus €7,200 for each family member, and you cannot work in Spain).
 
-Place Typical home price New Zealand (national median) NZ$763,000 (national median price, October 2026) Spain (average) €2,512/m² (average, Q3 2026) Villablino, León €541/m² (median, November 2026) Our 3-bedroom, 74 m² flat in Villablino €42,000 for the whole home
+Place Typical home price New Zealand (national median) NZ$763,000 (national median price, October 2026) Spain (average) €2,512/m² (average, Q3 2026) Villablino, León €621/m² (average, November 2026) Our 3-bedroom, 74 m² flat in Villablino €42,000 for the whole home
 
 ## Your options
 
@@ -3114,14 +3114,14 @@ Non-lucrative visa: €28,800 a year for the main applicant in 2026, which is 40
 
 Real example · for sale now 3-bedroom, 74 m² flat in Villablino €42,000 South-facing · furnished · UNESCO valley. See the home →
 ## Once the visa is sorted: where to live
-Many people choose a big city first and regret the rent. Villablino, in the Laciana Valley, a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, has fibre internet, a health centre, schools and two airports within reach, with homes around €541/m² (median, November 2026). See the homes we have selected or read our full guide to Villablino .
+Many people choose a big city first and regret the rent. Villablino, in the Laciana Valley, a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, has fibre internet, a health centre, schools and two airports within reach, with homes around €621/m² (average, November 2026). See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 Can New Zealanders live in Spain?
 Yes, with a visa: working holiday (18–30), digital nomad or non-lucrative.
 
 How much is a home in Spain compared with NZ?
-NZ's national median is NZ$763,000 (national median price, October 2026); in Villablino homes cost around €541/m² (median, November 2026).
+NZ's national median is NZ$763,000 (national median price, October 2026); in Villablino homes cost around €621/m² (average, November 2026).
 
 ## Sources
 Working Holiday Visa Spain – Immigration Lawyers Spain
@@ -3138,9 +3138,9 @@ Rules and figures change. We re-check them every time we update this site, but a
 URL: https://hiddenspainbargains.netlify.app/guides/nz-house-prices-vs-spain.html
 
 Cost of living & homes
-A NZ$763,000 median, or a mountain home in Spain? New Zealand's median house price is NZ$763,000 (national median price, October 2026). In Villablino, in Spain's Laciana Valley, homes sell for around €541/m² (median, November 2026).
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 5 min read
-A couple having coffee on the terrace of a stone house in a green mountain village. AI-generated illustration. Place Typical home price New Zealand (national median) NZ$763,000 (national median price, October 2026) Spain (average, per m²) €2,512/m² (average, Q3 2026) Villablino (per m²) €541/m² (median, November 2026) Our 3-bedroom, 74 m² flat in Villablino €42,000 for the whole home
+A NZ$763,000 median, or a mountain home in Spain? New Zealand's median house price is NZ$763,000 (national median price, October 2026). In Villablino, in Spain's Laciana Valley, homes sell for around €621/m² (average, November 2026).
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 5 min read
+A couple having coffee on the terrace of a stone house in a green mountain village. AI-generated illustration. Place Typical home price New Zealand (national median) NZ$763,000 (national median price, October 2026) Spain (average, per m²) €2,512/m² (average, Q3 2026) Villablino (per m²) €621/m² (average, November 2026) Our 3-bedroom, 74 m² flat in Villablino €42,000 for the whole home
 
 ## What €42,000 buys
 
@@ -3149,17 +3149,17 @@ Our current Villablino flat: three bedrooms, one bathroom, 74 m², south-facing 
 Real example · for sale now 3-bedroom, 74 m² flat in Villablino €42,000 South-facing · furnished · UNESCO valley. See the home →
 ## Running costs
 
-A yearly municipal tax (IBI), and, if you don't live in Spain, a yearly non-resident tax: 1.1% of the cadastral value (2% if the town's values have not been revised since 2012), taxed at 19% for EU/EEA residents or 24% for everyone else. All costs explained .
+A yearly municipal tax (IBI), and, if you don't live in Spain, a yearly non-resident tax: 19% (EU/EEA residents) or 24% (everyone else) of a deemed income equal to 1.1% of the cadastral value (2% if the town's values have not been revised since 2012). All costs explained .
 
 ## What your money buys in Villablino
-In Villablino, in León's Laciana Valley, homes cost around €541/m² (median, November 2026), against €2,512/m² (average, Q3 2026) for Spain as a whole. Our current listing is a 3-bedroom, 74 m² flat at €42,000, furnished and south-facing. See it here or read our full guide to Villablino .
+In Villablino, in León's Laciana Valley, homes cost around €621/m² (average, November 2026), against €2,512/m² (average, Q3 2026) for all homes in Spain. Our current listing is a 3-bedroom, 74 m² flat at €42,000, furnished and south-facing. See it here or read our full guide to Villablino .
 
 ## Frequently asked questions
 What is the median house price in NZ?
 NZ$763,000 (national median price, October 2026).
 
 How much is a home in Villablino?
-Around €541/m² (median, November 2026).
+Around €621/m² (average, November 2026).
 
 ## Sources
 REINZ via interest.co.nz
@@ -3176,7 +3176,7 @@ URL: https://hiddenspainbargains.netlify.app/guides/working-holiday-visa-spain-f
 
 Visas & paperwork
 Spain's working holiday visa for New Zealanders The OE is a Kiwi tradition. Spain's version gives New Zealanders aged 18 to 30 up to 12 months of living and working in Spain.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 4 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 4 min read
 A young woman serving tapas behind the counter of a busy Spanish bar. AI-generated illustration.
 ## The basics
 
@@ -3192,7 +3192,7 @@ Most Kiwis do their OE in London. Spain offers a different year: lower costs, su
 Afterwards you can move to the digital nomad visa (an income of €2,849 a month for a single applicant in 2026, which is 200% of the Spanish minimum wage, and no more than 20% of the work for Spanish clients) or the non-lucrative visa.
 
 ## Once the visa is sorted: where to live
-Many people choose a big city first and regret the rent. Villablino, in the Laciana Valley, a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, has fibre internet, a health centre, schools and two airports within reach, with homes around €541/m² (median, November 2026). See the homes we have selected or read our full guide to Villablino .
+Many people choose a big city first and regret the rent. Villablino, in the Laciana Valley, a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, has fibre internet, a health centre, schools and two airports within reach, with homes around €621/m² (average, November 2026). See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 What is the age limit for New Zealanders?
@@ -3215,7 +3215,7 @@ URL: https://hiddenspainbargains.netlify.app/guides/brown-bears-and-birch-forest
 
 Nature & lifestyle
 Brown bears and birch forests: wild Spain New Zealand's wildlife is famous for its birds. In the mountains of north-west Spain, you share the valleys with the Cantabrian brown bear.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 5 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 5 min read
 A brown bear in a birch and oak forest in the Cantabrian Mountains. AI-generated illustration.
 ## The bears of the Cantabrian Mountains
 
@@ -3231,7 +3231,7 @@ Next door, Somiedo is an Asturian natural park and Biosphere Reserve (since 2000
 The valley is a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, with peaks above 2,000 metres and some of the finest birch forests in the Iberian Peninsula.
 
 ## Living here, not just visiting
-Villablino sits at about 1,015 m in a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, with trails from every village and Leitariegos ski resort about 15 km away. It is a real town of 7,585 residents (INE, 2025), with fibre internet and services, and homes around €541/m² (median, November 2026). See the homes we have selected or read our full guide to Villablino .
+Villablino sits at about 1,015 m in a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, with trails from every village and Leitariegos ski resort about 15 km away. It is a real town of 7,585 residents (INE, 2025), with fibre internet and services, and homes around €621/m² (average, November 2026). See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 Are there bears in Spain?
@@ -3253,7 +3253,7 @@ URL: https://hiddenspainbargains.netlify.app/guides/las-medulas-and-el-bierzo-la
 
 Nature & lifestyle
 Las Médulas and El Bierzo: landscapes that rival home You grew up with some of the world's great landscapes, so you're hard to impress. Las Médulas might do it: a UNESCO World Heritage Site (since 1997) and the largest open-pit gold mine of the Roman Empire, about 25 km south-west of Ponferrada.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 5 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 5 min read
 The red peaks of Las Médulas rising out of green chestnut woods. AI-generated illustration.
 ## Las Médulas
 
@@ -3266,10 +3266,10 @@ A green basin of vineyards around Ponferrada, a city of 63,186 residents (INE, 2
 
 ## The Laciana Valley
 
-North of Ponferrada, Villablino sits in a UNESCO Biosphere Reserve with homes around €541/m² (median, November 2026).
+North of Ponferrada, Villablino sits in a UNESCO Biosphere Reserve with homes around €621/m² (average, November 2026).
 
 ## Living here, not just visiting
-Villablino sits at about 1,015 m in a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, with trails from every village and Leitariegos ski resort about 15 km away. It is a real town of 7,585 residents (INE, 2025), with fibre internet and services, and homes around €541/m² (median, November 2026). See the homes we have selected or read our full guide to Villablino .
+Villablino sits at about 1,015 m in a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, with trails from every village and Leitariegos ski resort about 15 km away. It is a real town of 7,585 residents (INE, 2025), with fibre internet and services, and homes around €621/m² (average, November 2026). See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 What is Las Médulas?
@@ -3293,7 +3293,7 @@ URL: https://hiddenspainbargains.netlify.app/guides/remote-work-from-spain-on-nz
 
 Remote work
 Remote work from Spain on a New Zealand income Working with New Zealand from Spain means working while they sleep, and the other way round. With the digital nomad visa you need an income of €2,849 a month for a single applicant in 2026, which is 200% of the Spanish minimum wage, and no more than 20% of the work for Spanish clients.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 5 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 5 min read
 A man working in a bright coworking space with views of a white mountain town. AI-generated illustration.
 ## The visa
 
@@ -3313,7 +3313,7 @@ For homes in the smaller villages we check the connection at the exact address b
 Spend more than 183 days a year in Spain and you normally become a Spanish tax resident. Get cross-border advice first.
 
 ## A mountain office with fibre
-Villablino, in a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, has fibre internet in town plus 4G and 5G, a health centre, schools and supermarkets. León Airport is 98 km away and Asturias Airport 153 km, and homes cost around €541/m² (median, November 2026). See the homes we have selected or read our full guide to Villablino .
+Villablino, in a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, has fibre internet in town plus 4G and 5G, a health centre, schools and supermarkets. León Airport is 98 km away and Asturias Airport 153 km, and homes cost around €621/m² (average, November 2026). See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 What is the time difference between NZ and Spain?
@@ -3335,14 +3335,14 @@ URL: https://hiddenspainbargains.netlify.app/guides/moving-to-spain-from-the-uk-
 
 Visas & paperwork
 Moving to Spain from the UK in 2026: the honest guide Since Brexit, UK passport holders can stay up to 90 days in any 180-day period in the Schengen area without a visa. To live here you need a visa, but the routes are clear, and a home in Spain can cost a fraction of one in Britain.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 7 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 7 min read
 A couple unloading boxes outside a whitewashed village house as neighbours wave from a balcony. AI-generated illustration. Quick answer: remote workers use the digital nomad visa (an income of €2,849 a month for a single applicant in 2026, which is 200% of the Spanish minimum wage, and no more than 20% of the work for Spanish clients); retirees and savers use the non-lucrative visa (€28,800 a year for the main applicant in 2026, which is 400% of the IPREM index, plus €7,200 for each family member, and you cannot work in Spain). State pensioners can get Spanish public healthcare through the S1 form.
 
 ## Why so many Britons are looking at Spain
 
 The average UK home costs £273,000 (UK average, September 2026) and the average private rent is £1,411 a month (UK average private rent, October 2026). Many people pay that rent for years and still can't buy. In much of rural Spain you can own a home outright for the price of a deposit in Britain.
 
-Place Typical home price United Kingdom (average) £273,000 (UK average, September 2026) Spain (average) €2,512/m² (average, Q3 2026) Villablino, León €541/m² (median, November 2026) Our 3-bedroom, 74 m² flat in Villablino €42,000 for the whole home
+Place Typical home price United Kingdom (average) £273,000 (UK average, September 2026) Spain (average) €2,512/m² (average, Q3 2026) Villablino, León €621/m² (average, November 2026) Our 3-bedroom, 74 m² flat in Villablino €42,000 for the whole home
 
 Real example · for sale now 3-bedroom, 74 m² flat in Villablino €42,000 South-facing · furnished · UNESCO valley. See the home →
 ## The visa you need
@@ -3358,7 +3358,7 @@ Owning a home does not give you residence on its own. See our visa guide .
 UK State Pension recipients living in Spain may get Spanish state healthcare paid by the UK through an S1 form. And the UK State Pension is paid in Spain and uprated every year.
 
 ## Once the visa is sorted: where to live
-Many people choose a big city first and regret the rent. Villablino, in the Laciana Valley, a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, has fibre internet, a health centre, schools and two airports within reach, with homes around €541/m² (median, November 2026). See the homes we have selected or read our full guide to Villablino .
+Many people choose a big city first and regret the rent. Villablino, in the Laciana Valley, a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, has fibre internet, a health centre, schools and two airports within reach, with homes around €621/m² (average, November 2026). See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 Can I live in Spain after Brexit?
@@ -3368,7 +3368,7 @@ Is the UK State Pension paid in Spain?
 Yes. The UK State Pension is paid in Spain and uprated every year.
 
 How much does a home cost in rural Spain?
-In Villablino around €541/m² (median, November 2026).
+In Villablino around €621/m² (average, November 2026).
 
 ## Sources
 GOV.UK – Spain entry requirements
@@ -3388,11 +3388,11 @@ URL: https://hiddenspainbargains.netlify.app/guides/retire-in-spain-on-a-uk-stat
 
 Retirement
 Retiring to Spain on a UK State Pension Retiring to Spain is still very possible after Brexit. The UK State Pension is paid in Spain and uprated every year, and UK State Pension recipients living in Spain may get Spanish state healthcare paid by the UK through an S1 form.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 6 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 6 min read
 A retired couple buying fruit and vegetables at a market stall in a Spanish town square. AI-generated illustration.
 ## Step 1: the non-lucrative visa
 
-This is the visa for people who will not work in Spain. You need €28,800 a year for the main applicant in 2026, which is 400% of the IPREM index, plus €7,200 for each family member, and you cannot work in Spain. A State Pension on its own is often not enough, but most retirees combine it with a workplace or private pension, or savings.
+This is the visa most retirees use. You need €28,800 a year for the main applicant in 2026, which is 400% of the IPREM index, plus €7,200 for each family member, and you cannot work in Spain. A State Pension on its own is often not enough, but most retirees combine it with a workplace or private pension, or savings.
 
 Real example · for sale now 3-bedroom, 74 m² flat in Villablino €42,000 South-facing · furnished · UNESCO valley. See the home →
 ## Step 2: healthcare with the S1
@@ -3401,14 +3401,14 @@ UK State Pension recipients living in Spain may get Spanish state healthcare pai
 
 ## Step 3: a home with no mortgage
 
-Retiring without rent or a mortgage changes everything. With homes in Villablino at around €541/m² (median, November 2026), many people can buy outright with the money from selling a UK home, and keep the rest as savings.
+Retiring without rent or a mortgage changes everything. With homes in Villablino at around €621/m² (average, November 2026), many people can buy outright with the money from selling a UK home, and keep the rest as savings.
 
 ## Why a mountain town and not the Costas?
 
 Green valleys, four seasons, stone villages and no tourist crowds. Life is quiet, but everything you need day to day is within walking distance.
 
 ## A calm place with everything close by
-Villablino has 7,585 residents (INE, 2025), a health centre with an emergency service, pharmacies and shops within walking distance, and Hospital El Bierzo in Ponferrada as its reference hospital. Homes cost around €541/m² (median, November 2026), which lets many retirees buy outright and keep their savings. See the homes we have selected or read our full guide to Villablino .
+Villablino has 7,585 residents (INE, 2025), a health centre with an emergency service, pharmacies and shops within walking distance, and Hospital El Bierzo in Ponferrada as its reference hospital. Homes cost around €621/m² (average, November 2026), which lets many retirees buy outright and keep their savings. See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 How much do I need for the non-lucrative visa?
@@ -3431,9 +3431,9 @@ Rules and figures change. We re-check them every time we update this site, but a
 URL: https://hiddenspainbargains.netlify.app/guides/uk-house-prices-vs-spain.html
 
 Cost of living & homes
-UK house prices vs Spain: what your money buys The average UK home costs £273,000 (UK average, September 2026). In Villablino, in north-west Spain, homes sell for around €541/m² (median, November 2026).
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 5 min read
-A bright living room with tall balcony doors open onto old-town rooftops. AI-generated illustration. Place Typical home price United Kingdom (average home) £273,000 (UK average, September 2026) Spain (average, per m²) €2,512/m² (average, Q3 2026) Villablino (per m²) €541/m² (median, November 2026) Our 3-bedroom, 74 m² flat in Villablino €42,000 for the whole home
+UK house prices vs Spain: what your money buys The average UK home costs £273,000 (UK average, September 2026). In Villablino, in north-west Spain, homes sell for around €621/m² (average, November 2026).
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 5 min read
+A bright living room with tall balcony doors open onto old-town rooftops. AI-generated illustration. Place Typical home price United Kingdom (average home) £273,000 (UK average, September 2026) Spain (average, per m²) €2,512/m² (average, Q3 2026) Villablino (per m²) €621/m² (average, November 2026) Our 3-bedroom, 74 m² flat in Villablino €42,000 for the whole home
 
 ## What that means in practice
 
@@ -3445,14 +3445,14 @@ Real example · for sale now 3-bedroom, 74 m² flat in Villablino €42,000 Sout
 You won't be in a big city. You will be in a real town of 7,585 residents (INE, 2025), surrounded by mountains, with fibre internet and services. For many people that is exactly the point.
 
 ## What your money buys in Villablino
-In Villablino, in León's Laciana Valley, homes cost around €541/m² (median, November 2026), against €2,512/m² (average, Q3 2026) for Spain as a whole. Our current listing is a 3-bedroom, 74 m² flat at €42,000, furnished and south-facing. See it here or read our full guide to Villablino .
+In Villablino, in León's Laciana Valley, homes cost around €621/m² (average, November 2026), against €2,512/m² (average, Q3 2026) for all homes in Spain. Our current listing is a 3-bedroom, 74 m² flat at €42,000, furnished and south-facing. See it here or read our full guide to Villablino .
 
 ## Frequently asked questions
 How much is the average home in the UK?
 £273,000 (UK average, September 2026).
 
 How much is a home in Villablino?
-Around €541/m² (median, November 2026).
+Around €621/m² (average, November 2026).
 
 ## Sources
 ONS – Private rent and house prices, UK: November 2026
@@ -3468,7 +3468,7 @@ URL: https://hiddenspainbargains.netlify.app/guides/stop-renting-in-the-uk-own-a
 
 Cost of living & homes
 Tired of UK rent? How owning a home in Spain changes the maths The average private rent in the UK is £1,411 a month (UK average private rent, October 2026). At that rate, a little over two years of rent would pay for our three-bedroom flat in Villablino.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 5 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 5 min read
 A smiling woman holding the keys at the door of her new Spanish flat. AI-generated illustration.
 ## Rent vs own: a simple comparison
 
@@ -3481,12 +3481,12 @@ The transfer tax when you buy: 8% (10% on the part of the price above €250,000
 
 A yearly municipal tax (IBI), usually modest in small towns.
 
-If you don't live in Spain, a yearly non-resident tax: 1.1% of the cadastral value (2% if the town's values have not been revised since 2012), taxed at 19% for EU/EEA residents or 24% for everyone else.
+If you don't live in Spain, a yearly non-resident tax: 19% (EU/EEA residents) or 24% (everyone else) of a deemed income equal to 1.1% of the cadastral value (2% if the town's values have not been revised since 2012).
 
 See every cost in our costs and taxes guide .
 
 ## What your money buys in Villablino
-In Villablino, in León's Laciana Valley, homes cost around €541/m² (median, November 2026), against €2,512/m² (average, Q3 2026) for Spain as a whole. Our current listing is a 3-bedroom, 74 m² flat at €42,000, furnished and south-facing. See it here or read our full guide to Villablino .
+In Villablino, in León's Laciana Valley, homes cost around €621/m² (average, November 2026), against €2,512/m² (average, Q3 2026) for all homes in Spain. Our current listing is a 3-bedroom, 74 m² flat at €42,000, furnished and south-facing. See it here or read our full guide to Villablino .
 
 ## Frequently asked questions
 What is the average rent in the UK?
@@ -3510,11 +3510,11 @@ URL: https://hiddenspainbargains.netlify.app/guides/work-remotely-from-spain-for
 
 Remote work
 Working remotely from Spain for a UK company The Spanish digital nomad visa lets you live in Spain while you work for a UK employer or clients. You need an income of €2,849 a month for a single applicant in 2026, which is 200% of the Spanish minimum wage, and no more than 20% of the work for Spanish clients.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 6 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 6 min read
 A man working on a laptop under the arcades of a Spanish main square. AI-generated illustration.
 ## Who the visa is for
 
-Employees of foreign companies and freelancers with foreign clients. Most of your work must come from outside Spain: an income of €2,849 a month for a single applicant in 2026, which is 200% of the Spanish minimum wage, and no more than 20% of the work for Spanish clients.
+Employees of foreign companies and freelancers with foreign clients. You need an income of €2,849 a month for a single applicant in 2026, which is 200% of the Spanish minimum wage, and no more than 20% of the work for Spanish clients.
 
 Real example · for sale now 3-bedroom, 74 m² flat in Villablino €42,000 South-facing · furnished · UNESCO valley. See the home →
 ## Time zone
@@ -3530,7 +3530,7 @@ Villablino has fibre internet in town plus 4G and 5G. For homes in the smaller v
 If you live in Spain more than 183 days a year you normally become a Spanish tax resident. Talk to a cross-border tax adviser before you move. Read our tax overview .
 
 ## A mountain office with fibre
-Villablino, in a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, has fibre internet in town plus 4G and 5G, a health centre, schools and supermarkets. León Airport is 98 km away and Asturias Airport 153 km, and homes cost around €541/m² (median, November 2026). See the homes we have selected or read our full guide to Villablino .
+Villablino, in a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, has fibre internet in town plus 4G and 5G, a health centre, schools and supermarkets. León Airport is 98 km away and Asturias Airport 153 km, and homes cost around €621/m² (average, November 2026). See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 How much do I need to earn for the Spanish digital nomad visa?
@@ -3552,7 +3552,7 @@ URL: https://hiddenspainbargains.netlify.app/guides/green-spain-for-brits-who-do
 
 Nature & lifestyle
 Green Spain: for Britons who don't want the Costas Not everyone dreams of a beach bar. North-west Spain is green, mountainous and quiet, more Lake District than Benidorm, but with more sun and much lower prices.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 5 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 5 min read
 A couple walking their dog on a green mountain path above a stone village. AI-generated illustration.
 ## What it is like
 
@@ -3568,11 +3568,11 @@ The mountains around the valley are home to the Cantabrian brown bear and the ca
 Leitariegos ski resort is about 15 km from Villablino, and trails start from the villages of the valley.
 
 ## Living here, not just visiting
-Villablino sits at about 1,015 m in a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, with trails from every village and Leitariegos ski resort about 15 km away. It is a real town of 7,585 residents (INE, 2025), with fibre internet and services, and homes around €541/m² (median, November 2026). See the homes we have selected or read our full guide to Villablino .
+Villablino sits at about 1,015 m in a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, with trails from every village and Leitariegos ski resort about 15 km away. It is a real town of 7,585 residents (INE, 2025), with fibre internet and services, and homes around €621/m² (average, November 2026). See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 Is north-west Spain rainy?
-It is greener and wetter than southern Spain: average highs of about 7°C in January and 28°C in July, with drier summers (approximate model averages).
+Yes, it is greener and wetter than southern Spain, especially outside the summer months, which are drier: average highs of about 7°C in January and 28°C in July, with drier summers (approximate model averages).
 
 Are there bears near Villablino?
 Yes, in the surrounding mountains, not in town.
@@ -3591,7 +3591,7 @@ URL: https://hiddenspainbargains.netlify.app/guides/moving-to-spain-from-the-us-
 
 Visas & paperwork
 Moving to Spain from the US: the visas that actually work Americans can stay in Spain as tourists for up to 90 days. To live here you need a visa, and the two that fit most people are the digital nomad visa (an income of €2,849 a month for a single applicant in 2026, which is 200% of the Spanish minimum wage, and no more than 20% of the work for Spanish clients) and the non-lucrative visa (€28,800 a year for the main applicant in 2026, which is 400% of the IPREM index, plus €7,200 for each family member, and you cannot work in Spain).
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 7 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 7 min read
 A couple planning their move on a laptop with passports and paperwork in a Spanish flat. AI-generated illustration.
 ## Option 1: digital nomad visa
 
@@ -3608,10 +3608,10 @@ The US taxes its citizens on worldwide income wherever they live, and Spain taxe
 
 ## What a home costs
 
-Place Typical home price United States (median existing home) $416,700 (median existing-home price, October 2026) Spain (average) €2,512/m² (average, Q3 2026) Villablino, León €541/m² (median, November 2026) Our 3-bedroom, 74 m² apartment in Villablino €42,000 for the whole home
+Place Typical home price United States (median existing home) $409,400 (median existing-home price, November 2026) Spain (average) €2,512/m² (average, Q3 2026) Villablino, León €621/m² (average, November 2026) Our 3-bedroom, 74 m² apartment in Villablino €42,000 for the whole home
 
 ## Once the visa is sorted: where to live
-Many people choose a big city first and regret the rent. Villablino, in the Laciana Valley, a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, has fibre internet, a health centre, schools and two airports within reach, with homes around €541/m² (median, November 2026). See the homes we have selected or read our full guide to Villablino .
+Many people choose a big city first and regret the rent. Villablino, in the Laciana Valley, a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, has fibre internet, a health centre, schools and two airports within reach, with homes around €621/m² (average, November 2026). See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 Can Americans live in Spain?
@@ -3633,13 +3633,13 @@ MITECO – Valle de Laciana Biosphere Reserve
 Rules and figures change. We re-check them every time we update this site, but always confirm with a Spanish lawyer, tax adviser or the consulate before you act.
 
 ---
-# A $416,700 median home, or a paid-off home in Spain?
+# A $409,400 median home, or a paid-off home in Spain?
 URL: https://hiddenspainbargains.netlify.app/guides/us-home-prices-vs-spain.html
 
 Cost of living & homes
-A $416,700 median home, or a paid-off home in Spain? The median existing-home price in the US is $416,700 (median existing-home price, October 2026). In Villablino, north-west Spain, homes sell for around €541/m² (median, November 2026).
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 5 min read
-A couple holding the keys outside their new home on a flower-filled Spanish street. AI-generated illustration. Place Typical home price United States (median existing home) $416,700 (median existing-home price, October 2026) Spain (average, per m²) €2,512/m² (average, Q3 2026) Villablino (per m²) €541/m² (median, November 2026) Our 3-bedroom, 74 m² apartment in Villablino €42,000 for the whole home
+A $409,400 median home, or a paid-off home in Spain? The median existing-home price in the US is $409,400 (median existing-home price, November 2026). In Villablino, north-west Spain, homes sell for around €621/m² (average, November 2026).
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 5 min read
+A couple holding the keys outside their new home on a flower-filled Spanish street. AI-generated illustration. Place Typical home price United States (median existing home) $409,400 (median existing-home price, November 2026) Spain (average, per m²) €2,512/m² (average, Q3 2026) Villablino (per m²) €621/m² (average, November 2026) Our 3-bedroom, 74 m² apartment in Villablino €42,000 for the whole home
 
 ## No mortgage, no HOA, no property-tax shock
 
@@ -3651,14 +3651,14 @@ Real example · for sale now 3-bedroom, 74 m² apartment in Villablino €42,000
 A big American house and a two-car commute, for a compact town where shops, the health centre and schools are close together, surrounded by mountains.
 
 ## What your money buys in Villablino
-In Villablino, in León's Laciana Valley, homes cost around €541/m² (median, November 2026), against €2,512/m² (average, Q3 2026) for Spain as a whole. Our current listing is a 3-bedroom, 74 m² apartment at €42,000, furnished and south-facing. See it here or read our full guide to Villablino .
+In Villablino, in León's Laciana Valley, homes cost around €621/m² (average, November 2026), against €2,512/m² (average, Q3 2026) for all homes in Spain. Our current listing is a 3-bedroom, 74 m² apartment at €42,000, furnished and south-facing. See it here or read our full guide to Villablino .
 
 ## Frequently asked questions
 What is the median home price in the US?
-$416,700 (median existing-home price, October 2026).
+$409,400 (median existing-home price, November 2026).
 
 What does a home cost in Villablino?
-Around €541/m² (median, November 2026).
+Around €621/m² (average, November 2026).
 
 ## Sources
 National Association of Realtors
@@ -3674,7 +3674,7 @@ URL: https://hiddenspainbargains.netlify.app/guides/remote-work-in-spain-on-us-i
 
 Remote work
 Remote work in Spain on a US salary With the Spanish digital nomad visa you can live in Spain and keep working for a US company. You need an income of €2,849 a month for a single applicant in 2026, which is 200% of the Spanish minimum wage, and no more than 20% of the work for Spanish clients.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 6 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 6 min read
 A woman on a video call from a stone farmhouse overlooking vineyards. AI-generated illustration.
 ## The visa
 
@@ -3694,7 +3694,7 @@ As a US citizen you keep filing US returns. If you live in Spain more than 183 d
 For homes in the smaller villages we check the connection at the exact address before you decide.
 
 ## A mountain office with fibre
-Villablino, in a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, has fibre internet in town plus 4G and 5G, a health centre, schools and supermarkets. León Airport is 98 km away and Asturias Airport 153 km, and homes cost around €541/m² (median, November 2026). See the homes we have selected or read our full guide to Villablino .
+Villablino, in a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, has fibre internet in town plus 4G and 5G, a health centre, schools and supermarkets. León Airport is 98 km away and Asturias Airport 153 km, and homes cost around €621/m² (average, November 2026). See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 Can I work for a US company while living in Spain?
@@ -3716,7 +3716,7 @@ URL: https://hiddenspainbargains.netlify.app/guides/early-retirement-in-spain-fo
 
 Retirement
 Early retirement in Spain for Americans If you want to stop working and live on savings or a pension, the non-lucrative visa is the usual route. You need €28,800 a year for the main applicant in 2026, which is 400% of the IPREM index, plus €7,200 for each family member, and you cannot work in Spain.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 6 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 6 min read
 A couple cycling along a tree-lined canal past a Castilian village. AI-generated illustration.
 ## The non-lucrative visa
 
@@ -3725,14 +3725,14 @@ Besides that income, you need private health insurance and a clean criminal reco
 Real example · for sale now 3-bedroom, 74 m² apartment in Villablino €42,000 South-facing · furnished · UNESCO valley. See the home →
 ## Make your money last
 
-The biggest cost in retirement is housing. With homes in Villablino at around €541/m² (median, November 2026), many retirees buy outright and live without rent or a mortgage.
+The biggest cost in retirement is housing. With homes in Villablino at around €621/m² (average, November 2026), many retirees buy outright and live without rent or a mortgage.
 
 ## Healthcare
 
 Visa applicants need private health insurance. Villablino has a health centre with an emergency service, and the reference hospital for the area is Hospital El Bierzo in Ponferrada.
 
 ## A calm place with everything close by
-Villablino has 7,585 residents (INE, 2025), a health centre with an emergency service, pharmacies and shops within walking distance, and Hospital El Bierzo in Ponferrada as its reference hospital. Homes cost around €541/m² (median, November 2026), which lets many retirees buy outright and keep their savings. See the homes we have selected or read our full guide to Villablino .
+Villablino has 7,585 residents (INE, 2025), a health centre with an emergency service, pharmacies and shops within walking distance, and Hospital El Bierzo in Ponferrada as its reference hospital. Homes cost around €621/m² (average, November 2026), which lets many retirees buy outright and keep their savings. See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 How much do I need to retire in Spain?
@@ -3754,7 +3754,7 @@ URL: https://hiddenspainbargains.netlify.app/guides/small-town-spain-vs-american
 
 Nature & lifestyle
 Small-town Spain vs the American suburbs In a Spanish town, daily life happens on foot. The pharmacy, the supermarket, the bank and the health centre are a short walk from home.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 5 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 5 min read
 Children playing and neighbours chatting in a lively Spanish town square at sunset. AI-generated illustration.
 ## A town built for walking
 
@@ -3770,7 +3770,7 @@ The town sits in a UNESCO Biosphere Reserve of about 23,000 hectares, declared i
 Fibre internet, two airports within reach (León 98 km, Asturias 153 km) and, from Ponferrada, one direct train a day to Madrid, taking about four hours.
 
 ## Living here, not just visiting
-Villablino sits at about 1,015 m in a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, with trails from every village and Leitariegos ski resort about 15 km away. It is a real town of 7,585 residents (INE, 2025), with fibre internet and services, and homes around €541/m² (median, November 2026). See the homes we have selected or read our full guide to Villablino .
+Villablino sits at about 1,015 m in a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, with trails from every village and Leitariegos ski resort about 15 km away. It is a real town of 7,585 residents (INE, 2025), with fibre internet and services, and homes around €621/m² (average, November 2026). See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 Do I need a car in Villablino?
@@ -3792,7 +3792,7 @@ URL: https://hiddenspainbargains.netlify.app/guides/healthcare-in-spain-explaine
 
 Retirement
 Healthcare in Spain, explained for Americans Spain has a public health system for people who live and work here, and a large private sector. If you move on a visa, you will usually start with private insurance.
-By La Comercial Inmobiliaria · Figures last checked 7 December 2026 · 5 min read
+By La Comercial Inmobiliaria · Figures last checked 14 December 2026 · 5 min read
 A doctor talking with a patient in a bright consulting room. AI-generated illustration.
 ## Public healthcare
 
@@ -3808,7 +3808,7 @@ Applicants for the non-lucrative visa need private health insurance valid in Spa
 The town has a health centre with an emergency service and pharmacies. The reference hospital is Hospital El Bierzo in Ponferrada, 62 km away.
 
 ## A calm place with everything close by
-Villablino has 7,585 residents (INE, 2025), a health centre with an emergency service, pharmacies and shops within walking distance, and Hospital El Bierzo in Ponferrada as its reference hospital. Homes cost around €541/m² (median, November 2026), which lets many retirees buy outright and keep their savings. See the homes we have selected or read our full guide to Villablino .
+Villablino has 7,585 residents (INE, 2025), a health centre with an emergency service, pharmacies and shops within walking distance, and Hospital El Bierzo in Ponferrada as its reference hospital. Homes cost around €621/m² (average, November 2026), which lets many retirees buy outright and keep their savings. See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 Do I need private health insurance to move to Spain?

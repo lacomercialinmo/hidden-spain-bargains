@@ -9,7 +9,7 @@ dict(slug="whole-village-in-asturias-for-28500-euros", country=C, topic="cost", 
   kicker=TOPICS["cost"], title="A Whole Village in Asturias for €28,500: The Catches",
   h1="A whole village in Asturias for €28,500: what you get, and the three catches",
   desc="A hamlet with 7 stone houses, 2 hectares of woodland and a waterfall nearby is for sale in western Asturias for €28,500. What you get and what to check.",
-  lead="A whole hamlet in western Asturias, in green northern Spain, is on sale for €28,500. That buys seven old stone houses, about 13 buildings in total and two plots of land with a river nearby and a waterfall 800 metres away. It is a real bargain on paper, but it comes with three catches you should know before you fall in love with it.",
+  lead="A whole hamlet in western Asturias, in green northern Spain, is for sale for €28,500. That buys seven or eight old stone houses, about 13 buildings in total and two plots of land with a river nearby and a waterfall 800 metres away. It is a real bargain on paper, but it comes with three catches you should know before you fall in love with it.",
   body="""<div class="box"><p><b>The story:</b> the listing was published by the specialist portal Aldeas Abandonadas and reported by the Spanish press on 6 and 7 December 2026 (reference AAD11-26aldeasturias28). The photos on this page are illustrative: they show the area and similar villages, not the hamlet for sale.</p></div>
 <h2>What €28,500 buys</h2>
 <div class="tablewrap"><table><tr><th>Item</th><th>According to the listing</th></tr>
@@ -53,7 +53,7 @@ dict(slug="spain-new-government-housing-plans-foreign-buyers", country=C, topic=
   kicker=TOPICS["cost"], title="Spain's New Government Housing Plans: What Buyers Need to Know",
   h1="Spain's new government: what its housing plans could mean for foreign buyers",
   desc="Spain's 29 November election could change VAT, rent rules and taxes for non-EU buyers. What is proposed, what is law today and what it means for you.",
-  lead="Spain voted on 29 November 2026, and housing is near the top of the new majority's to-do list. The People's Party (PP) won the general election and, together with Vox, holds more than the 176 seats needed for an absolute majority. Alberto Núñez Feijóo is expected to become prime minister, most likely with Vox's support.",
+  lead="Spain voted on 29 November 2026, and housing is near the top of the new majority's to-do list. The People's Party (PP) won the general election and, together with Vox, holds at least the 176 seats needed for an absolute majority. Alberto Núñez Feijóo is expected to become prime minister, most likely with Vox's support.",
   body="""<p>If you are thinking of buying a home in Spain, this matters. Both parties campaigned on lower taxes for buyers, fewer rent rules and tougher action on squatters. One proposal also targets buyers from outside the European Union directly.</p>
 <div class="box"><p><b>The key point first: none of this is law yet.</b> Below is what was promised, what applies today, and how to read it as a foreign buyer.</p></div>
 <h2>Watch the 90-second summary</h2>
@@ -116,7 +116,7 @@ dict(slug="jesus-calleja-favourite-mountain-pena-ubina", country=C, topic="life"
 <h2>Can you climb it?</h2>
 <p>Yes, but it is a serious day out. The route from Torrebarrio is {F('ubina_route')}. In summer it has no technical sections, but in winter snow, ice and wind make it a mountaineering climb, so check the forecast and go with a guide if you are not experienced. If you just want the views, the walks through the valleys and high pastures below the peak are easy and beautiful.</p>
 <h2>Why this matters if you are thinking of moving here</h2>
-<p>Babia is the valley next to the Laciana Valley, where Villablino is. That puts one of Spain's most loved mountains a short drive from a real town with fibre internet, a health centre, schools and shops, where homes cost around {F('price_villablino')}. Brown bears, golden eagles, the ski slopes at Leitariegos and several Biosphere Reserves are all on the doorstep.</p>
+<p>Babia is the valley next to the Laciana Valley, where Villablino is. That puts one of Spain's most loved mountains a short drive from Villablino. Brown bears, golden eagles, the ski slopes at Leitariegos and several Biosphere Reserves are all on the doorstep.</p>
 <!--CLOSER-->""",
   faq=[("Who is Jesús Calleja?", "A Spanish mountaineer, adventurer and TV presenter from León who has climbed Everest and other 8,000 m peaks."),
        ("How high is Peña Ubiña?", Fc('ubina') + "."),

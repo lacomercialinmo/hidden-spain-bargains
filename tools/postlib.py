@@ -20,7 +20,7 @@ GUIDE = '<a href="/areas/villablino/">our full guide to Villablino</a>'
 
 CLOSERS = {
     "cost": lambda c: (f"<h2>What your money buys in Villablino</h2>"
-        f"<p>In Villablino, in León's Laciana Valley, homes cost around {F('price_villablino')}, against {F('price_spain')} for Spain as a whole. "
+        f"<p>In Villablino, in León's Laciana Valley, homes cost around {F('price_villablino')}, against {F('price_spain')} for all homes in Spain. "
         f"Our current listing is a 3-bedroom, {FEATURED['m2']} m² {home_word(c)} at {FEATURED['price']}, furnished and south-facing. "
         f"<a href=\"{FEATURED['url']}\">See it here</a> or read {GUIDE}.</p>"),
     "work": lambda c: (f"<h2>A mountain office with fibre</h2>"

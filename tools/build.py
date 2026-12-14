@@ -200,7 +200,7 @@ def request_form():
             '<select name="goal" aria-label="Goal"><option value="">Goal</option><option>Main home</option><option>Holiday home</option><option>Remote-work base</option><option>Retirement</option><option>Investment</option></select>'
             '<select name="lifestyle" aria-label="Lifestyle"><option value="">Lifestyle</option><option>Mountain</option><option>Coast</option><option>Countryside</option><option>Town or city</option></select>'
             '<textarea class="full" name="message" placeholder="Anything else? Areas, timing, must-haves…" aria-label="Message"></textarea>'
-            '<label class="full" style="font-size:13px;color:var(--muted)"><input type="checkbox" name="consent" value="yes" required style="width:auto"> I agree that my details are used to answer this request, as explained in the <a href=\"/privacy.html\">privacy policy</a>.</label>'
+            '<label class="full" style="font-size:13px;color:var(--muted)"><input type="checkbox" name="consent" value="yes" required style="width:auto"> I agree to my details being used to answer this request, as explained in the <a href=\"/privacy.html\">privacy policy</a>.</label>'
             '<button class="btn full" type="submit" style="font-size:16px;padding:13px">Send my search</button></form></div>')
 
 def properties_index():
@@ -367,7 +367,7 @@ def homepage(guides):
         '<input name="name" placeholder="Name" aria-label="Name" required><input type="email" name="email" placeholder="Email" aria-label="Email" required>'
         '<input name="country" placeholder="Your country" aria-label="Country"><input name="budget" placeholder="Budget (e.g. €60,000)" aria-label="Budget">'
         '<textarea class="full" name="message" aria-label="Message" placeholder="What are you looking for?"></textarea>'
-        '<label class="full" style="font-size:13px;color:var(--muted)"><input type="checkbox" name="consent" value="yes" required style="width:auto"> I agree that my details are used to answer me, as explained in the <a href="/privacy.html">privacy policy</a>.</label>'
+        '<label class="full" style="font-size:13px;color:var(--muted)"><input type="checkbox" name="consent" value="yes" required style="width:auto"> I agree to my details being used to reply to me, as explained in the <a href="/privacy.html">privacy policy</a>.</label>'
         '<button class="btn full" type="submit" style="font-size:16px;padding:13px">Send message</button></form>'
         '<p style="margin-top:14px">Or WhatsApp / call <a href="https://wa.me/34641188959">+34 641 18 89 59</a>' + (f' · <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a>' if CONTACT_EMAIL else '') + '</p></div></section>'
         f'<section class="hsec"><div class="wrap" style="max-width:780px"><div class="kicker">FAQ</div><h2>Questions buyers ask us</h2>{faq_html}</div></section>'

@@ -13,7 +13,7 @@ REGIONS = [
     ("Murcia", 7.75),
     ("Valencia region (Valencia, Alicante, Castellón)", 9),
 ]
-RATES = {"GBP": 0.83413, "USD": 1.0801, "CAD": 1.5412, "AUD": 1.6444, "NZD": 2.0117}  # ECB reference rates, 4 Dec 2026
+RATES = {"GBP": 0.83418, "USD": 1.0855, "CAD": 1.5530, "AUD": 1.6486, "NZD": 2.0067}  # ECB reference rates, 10 Dec 2026
 
 CALC = """
 <style>
@@ -40,7 +40,7 @@ CALC = """
 <p style="font-size:13px;color:var(--muted)" id="cn"></p>
 </div>
 <script>(function(){
-var R=%RATES%,S={GBP:"£",USD:"US$",CAD:"C$",AUD:"A$",NZD:"NZ$"},D="4 December 2026";
+var R=%RATES%,S={GBP:"£",USD:"US$",CAD:"C$",AUD:"A$",NZD:"NZ$"},D="10 December 2026";
 try{fetch("https://api.frankfurter.dev/v1/latest?base=EUR&symbols=GBP,USD,CAD,AUD,NZD").then(function(r){return r.json()}).then(function(j){if(j&&j.rates){R=j.rates;D=j.date;run()}}).catch(function(){})}catch(e){}
 function eur(n){return "€"+Math.round(n).toLocaleString("en-GB")}
 function fx(n,c){return c==="EUR"?"":" ("+S[c]+Math.round(n*R[c]).toLocaleString("en-GB")+")"}
@@ -64,7 +64,7 @@ FORM = """<div class="req" id="cost-check"><h2 style="font-family:var(--serif);f
 <input name="name" placeholder="Name" aria-label="Name" required><input type="email" name="email" placeholder="Email" aria-label="Email" required>
 <input name="country" placeholder="Your country" aria-label="Country"><input type="tel" name="phone" placeholder="Phone or WhatsApp (optional)" aria-label="Phone">
 <textarea class="full" name="message" placeholder="Town, or a link to the home you like" aria-label="Town or link"></textarea>
-<label class="full" style="font-size:13px;color:var(--muted)"><input type="checkbox" name="consent" value="yes" required style="width:auto"> I agree that my details are used to answer this request, as explained in the <a href="/privacy.html">privacy policy</a>.</label>
+<label class="full" style="font-size:13px;color:var(--muted)"><input type="checkbox" name="consent" value="yes" required style="width:auto"> I agree to my details being used to answer this request, as explained in the <a href="/privacy.html">privacy policy</a>.</label>
 <button class="btn full" type="submit" style="font-size:16px;padding:13px">Check the costs for me</button></form></div>"""
 
 def calc_html():
