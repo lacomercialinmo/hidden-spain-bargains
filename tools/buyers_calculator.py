@@ -12,6 +12,7 @@ REGIONS = [
     ("Castilla-La Mancha", 9),
     ("Murcia", 7.75),
     ("Valencia region (Valencia, Alicante, Castellón)", 9),
+    ("Catalonia", 10),
 ]
 RATES = {"GBP": 0.83648, "USD": 1.0704, "CAD": 1.5453, "AUD": 1.6548, "NZD": 1.9989}  # ECB reference rates, 18 Dec 2026
 
@@ -77,7 +78,7 @@ dict(slug="purchase-cost-calculator", kicker="Buyers guide · Calculator", mins=
   title="Spain Home Purchase Cost Calculator, in Your Currency",
   h1="How much does it really cost to buy a home in Spain?",
   desc="Free calculator: price, transfer tax by region, notary and registry fees for a resale home in Spain, shown in pounds, dollars or euros.",
-  lead=f"On a resale home in Spain you pay the price plus a regional transfer tax ({F('itp_regions')}) plus notary and land registry fees, {F('notary_registry')}. Enter a price below to see the total in your own currency.",
+  lead=f"On a resale home in Spain you pay the price plus a regional transfer tax ({F('itp_regions')}) plus notary and land registry fees ({F('notary_registry').split(' under the')[0]}). Enter a price below to see the total in your own currency.",
   body=calc_html() + f"""
 <h2>What is included</h2>
 <ul><li><b>Transfer tax (ITP):</b> paid by the buyer on resale homes. Each region sets its own rate; the calculator uses the general rate for homes under €250,000.</li>

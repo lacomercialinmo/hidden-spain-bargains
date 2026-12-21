@@ -98,7 +98,7 @@ dict(slug="christmas-in-the-snow-seasons-reversed", country=C, topic="life", img
 <h2>Summer without the burn</h2>
 <p>At about {F('vb_altitude')} above sea level, summer days are warm and nights cool. Rivers, forests and long evenings in the village squares.</p>
 <h2>Four real seasons</h2>
-<p>Green spring meadows, golden autumn birch forests, snow in winter. The valley is a {F('vb_unesco')}.</p>
+<p>Green spring meadows, golden autumn birch forests, snow in winter.</p>
 {villablino()}""",
   faq=[("Does it snow at Christmas in Villablino?", "Snow is common in the mountains in winter; Leitariegos ski resort is about 15 km away."),
        ("Are summers hot?", "Warm by day and cool at night, thanks to the altitude of about " + F('vb_altitude') + ".")],

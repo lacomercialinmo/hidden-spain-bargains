@@ -58,7 +58,7 @@ dict(slug="brown-bears-and-birch-forests", country=C, topic="life", img="nature"
 <h2>Where to watch them</h2>
 <p>Next door, Somiedo is {F('somiedo')}.</p>
 <h2>Forests you'll walk every weekend</h2>
-<p>The valley is a {F('vb_unesco')}, with peaks above 2,000 metres and some of the finest birch forests in the Iberian Peninsula.</p>
+<p>The valley has peaks above 2,000 metres and some of the finest birch forests in the Iberian Peninsula.</p>
 {villablino()}""",
   faq=[("Are there bears in Spain?", "Yes. The Cantabrian brown bear lives in the mountains of north-west Spain."),
        ("Where can I see bears?", "Guided bear-watching trips run in Somiedo Natural Park, Asturias.")],

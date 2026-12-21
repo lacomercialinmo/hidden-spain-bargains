@@ -66,13 +66,13 @@ dict(slug="spain-new-government-housing-plans-foreign-buyers", country=C, topic=
 <p>Both parties want to repeal Spain's 2023 Housing Law and free up more land for building. They differ on how far to cut taxes and on who benefits.</p>
 <div class="tablewrap"><table><tr><th>Measure</th><th>PP</th><th>Vox</th></tr>
 <tr><td>2023 Housing Law</td><td>Repeal, including rent-controlled "stressed areas" and the reference price index</td><td>Repeal</td></tr>
-<tr><td>VAT on a first new-build home</td><td>Cut from 10% to 4% for buyers under 40, payable in instalments</td><td>0% for Spanish families that meet its criteria</td></tr>
-<tr><td>Transfer tax (ITP) on a resale home</td><td>A lower rate for young buyers, agreed with the regions</td><td>100% relief on a first resale home</td></tr>
+<tr><td>VAT on a first new-build home</td><td>Cut from 10% to 4% for buyers under 40, with the option of paying the VAT in instalments alongside the mortgage</td><td>0% for Spanish families that meet its criteria</td></tr>
+<tr><td>Transfer tax (ITP) on a resale home</td><td>A lower rate for young buyers, agreed with the regions, with the option of paying it in instalments</td><td>100% relief on a first resale home</td></tr>
 <tr><td>Help with the deposit</td><td>State guarantee up to 20% of the price for under-40s; tax-free "Young Home" savings of up to €2,000 a year</td><td>Bring back the tax deduction for buying a main home</td></tr>
 <tr><td>Renting</td><td>Tax breaks for landlords who renew for 3 more years with rises below inflation</td><td>Tax incentives for long-term renting; deductions for Spanish tenants</td></tr>
 <tr><td>Squatters</td><td>Owners recover the home within 48 hours with a court order</td><td>Eviction in under 24 hours</td></tr>
 <tr><td>New homes</td><td>1 million homes, building licences in 3 months</td><td>More land, simpler permits, no numeric target</td></tr></table></div>
-<p style="font-size:14px;color:var(--muted)">Party programmes as summarised by Fotocasa and Brains Real Estate, 30 November to 2 December 2026.</p>
+<p style="font-size:14px;color:var(--muted)">Party programmes as summarised by Fotocasa, El Confidencial Digital and Brains Real Estate, 30 November to 2 December 2026.</p>
 <h2>What it could mean for foreign buyers</h2>
 <p><b>Higher taxes for non-EU buyers are a Vox idea, not a PP one.</b> Vox proposes heavier taxation for buyers from outside the EU and for speculative funds. The PP programme does not include it, so it would depend on negotiations between the two parties. Today Spain has no tax surcharge based on the buyer's nationality.</p>
 <p><b>The biggest tax cuts may not reach you.</b> Vox's 0% VAT is limited to Spanish families. The PP's 4% VAT and deposit guarantees target buyers under 40; the summaries we reviewed set no nationality condition, but details are not written yet.</p>
@@ -97,10 +97,11 @@ dict(slug="spain-new-government-housing-plans-foreign-buyers", country=C, topic=
 <p>Whatever you decide, check the rules on the day you sign. They may change in 2027.</p>
 <!--CLOSER-->""",
   faq=[("Has Spain banned foreigners from buying property?", "No. There is no ban and no nationality surcharge today. Vox has proposed higher taxes for non-EU buyers, but the PP has not backed it."),
-       ("Will VAT on new homes drop to 4%?", "It is a PP proposal for buyers under 40. It needs a new law, likely during 2027."),
+       ("Will VAT on new homes drop to 4%?", "It is a PP proposal for buyers under 40 buying their first new-build home, who could also pay the VAT in instalments alongside the mortgage. It needs a new law, likely during 2027."),
        ("Is the 2023 Housing Law still in force?", "Yes. Both parties want to repeal it, but it applies until a new law replaces it."),
        ("When will we know more?", "After the investiture vote, expected between late December 2026 and January 2027.")],
   sources=[("Las medidas en vivienda del partido que ha ganado las elecciones – Fotocasa, 30 November 2026", "https://www.fotocasa.es/fotocasa-life/sector/medidas-en-vivienda-partido-que-ha-ganado-las-elecciones/"),
+           ("La rebaja del IVA en vivienda que propone el PP – El Confidencial Digital, 2 December 2026", "https://www.elconfidencialdigital.com/politica/rebaja-iva-que-propone-pp-vivienda-200000-euros-costara-12000-euros-menos/202612021900001507666.html"),
            ("Cómo quedará la vivienda con el nuevo Gobierno del 29-N – Brains Real Estate", "https://brainsre.news/como-quedara-vivienda-nuevo-gobierno-29n/"),
            ("Gobierno de PP y Vox: qué puede cambiar en la vivienda, el alquiler y la okupación – Ros Legal Abogados", "https://roslegalabogados.com/que-cambia-vivienda-alquiler-gobierno-pp-vox/")]
           + BASE_SOURCES),

@@ -29,7 +29,7 @@ CLOSERS = {
         f"<a href=\"/properties/\">See the homes we have selected</a> or read {GUIDE}.</p>"),
     "retire": lambda c: (f"<h2>A calm place with everything close by</h2>"
         f"<p>Villablino has {F('vb_population')}, a health centre with an emergency service, pharmacies and shops within walking distance, and Hospital El Bierzo in Ponferrada as its reference hospital. "
-        f"Homes cost around {F('price_villablino')}, which lets many retirees buy outright and keep their savings. "
+        f"Homes cost around {F('price_villablino')}. "
         f"<a href=\"/properties/\">See the homes we have selected</a> or read {GUIDE}.</p>"),
     "visas": lambda c: (f"<h2>Once the visa is sorted: where to live</h2>"
         f"<p>Many people choose a big city first and regret the rent. Villablino, in the Laciana Valley, a {F('vb_unesco')}, has fibre internet, a health centre, schools and two airports within reach, "

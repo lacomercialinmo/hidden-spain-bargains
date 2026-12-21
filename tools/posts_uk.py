@@ -98,7 +98,7 @@ dict(slug="green-spain-for-brits-who-dont-want-the-costas", country=C, topic="li
   desc="Mountains, forests, four seasons and stone villages: the Spain most British buyers never see, and why the Laciana Valley could suit you.",
   lead="Not everyone dreams of a beach bar. North-west Spain is green, mountainous and quiet, more Lake District than Benidorm, but with more sun and much lower prices.",
   body=f"""<h2>What it is like</h2>
-<p>The Laciana Valley is a {F('vb_unesco')}, with peaks above 2,000 metres, birch forests and rivers. The weather has four real seasons: {F('vb_climate')}.</p>
+<p>The Laciana Valley has peaks above 2,000 metres, birch forests and rivers. The weather has four real seasons: {F('vb_climate')}.</p>
 <h2>Wildlife</h2>
 <p>The mountains around the valley are home to the Cantabrian brown bear and the capercaillie. They live in the mountains, not in town. Next door, Somiedo is {F('somiedo')}.</p>
 <h2>Winter sports and walking</h2>

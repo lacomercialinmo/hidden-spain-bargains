@@ -2020,12 +2020,12 @@ Prices are modelled averages that change every month. We re-check them regularly
 URL: https://hiddenspainbargains.netlify.app/buyers-guide/purchase-cost-calculator.html
 
 Buyers guide · Calculator
-How much does it really cost to buy a home in Spain? On a resale home in Spain you pay the price plus a regional transfer tax (from 6% in the Madrid region to 10% in Catalonia) plus notary and land registry fees, about €480 together on a €100,000 home and about €625 on a €200,000 home under the official fee scales, plus copies, so the final bill is usually a little higher. Enter a price below to see the total in your own currency.
+How much does it really cost to buy a home in Spain? On a resale home in Spain you pay the price plus a regional transfer tax (from 6% in the Madrid region to 10% in Catalonia) plus notary and land registry fees (about €480 together on a €100,000 home and about €625 on a €200,000 home). Enter a price below to see the total in your own currency.
 By La Comercial Inmobiliaria · Figures last checked 21 December 2026 · 2 min read
 
 Price of the home (€)
 
-Region Castile and León (León, Valladolid, Ávila, Palencia, Zamora, Soria, Burgos, Segovia) – 8% Madrid region – 6% Andalusia – 7% Galicia – 8% Asturias – 8% Extremadura – 8% Castilla-La Mancha – 9% Murcia – 7.75% Valencia region (Valencia, Alicante, Castellón) – 9%
+Region Castile and León (León, Valladolid, Ávila, Palencia, Zamora, Soria, Burgos, Segovia) – 8% Madrid region – 6% Andalusia – 7% Galicia – 8% Asturias – 8% Extremadura – 8% Castilla-La Mancha – 9% Murcia – 7.75% Valencia region (Valencia, Alicante, Castellón) – 9% Catalonia – 10%
 
 Lawyer or gestoría, if you use one (€, optional)
 
@@ -2200,7 +2200,7 @@ Buyers guide · Visas
 Visas to live in Spain in 2026 Buying a home in Spain does not give you the right to live here. If you are not an EU citizen you need a visa, and the three most used ones are the digital nomad visa, the non-lucrative visa and the working holiday visa.
 By La Comercial Inmobiliaria · Figures last checked 21 December 2026 · 7 min read
 Passports from several countries next to a map of Spain. AI-generated illustration.
-Quick answer: remote workers usually choose the digital nomad visa (an income of €2,849 a month for a single applicant in 2026, which is 200% of the Spanish minimum wage, and no more than 20% of the work for Spanish clients). Retirees and people living on savings usually choose the non-lucrative visa (€28,800 a year for the main applicant in 2026, which is 400% of the IPREM index, plus €7,200 for each family member, and you cannot work in Spain). Young Australians, New Zealanders and Canadians can use the working holiday visa (ages 18–30 for Australians and New Zealanders, 18–35 for Canadians), which gives up to 12 months of living and working in Spain.
+Quick answer: remote workers usually choose the digital nomad visa (an income of €2,849 a month). Retirees and people living on savings usually choose the non-lucrative visa (€28,800 a year). Young Australians, New Zealanders and Canadians can use the working holiday visa (ages 18–30 for Australians and New Zealanders, 18–35 for Canadians), which gives up to 12 months of living and working in Spain.
 
 ## Digital nomad visa (remote work)
 
@@ -2511,7 +2511,7 @@ At about 1,015 m above sea level, summer days are warm and nights cool. Rivers, 
 
 ## Four real seasons
 
-Green spring meadows, golden autumn birch forests, snow in winter. The valley is a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003.
+Green spring meadows, golden autumn birch forests, snow in winter.
 
 ## Living here, not just visiting
 Villablino sits at about 1,015 m in a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, with trails from every village and Leitariegos ski resort about 15 km away. It is a real town of 7,585 residents (INE, 2025), with fibre internet and services, and homes around €621/m² (average, November 2026). See the homes we have selected or read our full guide to Villablino .
@@ -2758,7 +2758,7 @@ By La Comercial Inmobiliaria · Figures last checked 21 December 2026 · 5 min r
 A retired couple strolling hand in hand past a Romanesque church in a Spanish old town. AI-generated illustration.
 ## The visa
 
-The non-lucrative visa is the retirement route. You need €28,800 a year for the main applicant in 2026, which is 400% of the IPREM index, plus €7,200 for each family member, and you cannot work in Spain. You also need private health insurance.
+The non-lucrative visa is the retirement route. You need €28,800 a year for the main applicant in 2026, which is 400% of the IPREM index, plus €7,200 for each family member, and you cannot work in Spain.
 
 Real example · for sale now 3-bedroom, 74 m² apartment in Villablino €42,000 South-facing · furnished · UNESCO valley. See the home →
 ## The home
@@ -2770,7 +2770,7 @@ In Villablino homes cost around €621/m² (average, November 2026); in Castell�
 Non-lucrative visa applicants need private health insurance with full cover in Spain.
 
 ## A calm place with everything close by
-Villablino has 7,585 residents (INE, 2025), a health centre with an emergency service, pharmacies and shops within walking distance, and Hospital El Bierzo in Ponferrada as its reference hospital. Homes cost around €621/m² (average, November 2026), which lets many retirees buy outright and keep their savings. See the homes we have selected or read our full guide to Villablino .
+Villablino has 7,585 residents (INE, 2025), a health centre with an emergency service, pharmacies and shops within walking distance, and Hospital El Bierzo in Ponferrada as its reference hospital. Homes cost around €621/m² (average, November 2026). See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 What visa do I need to retire in Spain?
@@ -2968,14 +2968,14 @@ Both parties want to repeal Spain's 2023 Housing Law and free up more land for b
 
 Measure PP Vox
 2023 Housing Law Repeal, including rent-controlled "stressed areas" and the reference price index Repeal
-VAT on a first new-build home Cut from 10% to 4% for buyers under 40, payable in instalments 0% for Spanish families that meet its criteria
-Transfer tax (ITP) on a resale home A lower rate for young buyers, agreed with the regions 100% relief on a first resale home
+VAT on a first new-build home Cut from 10% to 4% for buyers under 40, with the option of paying the VAT in instalments alongside the mortgage 0% for Spanish families that meet its criteria
+Transfer tax (ITP) on a resale home A lower rate for young buyers, agreed with the regions, with the option of paying it in instalments 100% relief on a first resale home
 Help with the deposit State guarantee up to 20% of the price for under-40s; tax-free "Young Home" savings of up to €2,000 a year Bring back the tax deduction for buying a main home
 Renting Tax breaks for landlords who renew for 3 more years with rises below inflation Tax incentives for long-term renting; deductions for Spanish tenants
 Squatters Owners recover the home within 48 hours with a court order Eviction in under 24 hours
 New homes 1 million homes, building licences in 3 months More land, simpler permits, no numeric target
 
-Party programmes as summarised by Fotocasa and Brains Real Estate, 30 November to 2 December 2026.
+Party programmes as summarised by Fotocasa, El Confidencial Digital and Brains Real Estate, 30 November to 2 December 2026.
 
 ## What it could mean for foreign buyers
 
@@ -3029,7 +3029,7 @@ Has Spain banned foreigners from buying property?
 No. There is no ban and no nationality surcharge today. Vox has proposed higher taxes for non-EU buyers, but the PP has not backed it.
 
 Will VAT on new homes drop to 4%?
-It is a PP proposal for buyers under 40. It needs a new law, likely during 2027.
+It is a PP proposal for buyers under 40 buying their first new-build home, who could also pay the VAT in instalments alongside the mortgage. It needs a new law, likely during 2027.
 
 Is the 2023 Housing Law still in force?
 Yes. Both parties want to repeal it, but it applies until a new law replaces it.
@@ -3039,6 +3039,7 @@ After the investiture vote, expected between late December 2026 and January 2027
 
 ## Sources
 Las medidas en vivienda del partido que ha ganado las elecciones – Fotocasa, 30 November 2026
+La rebaja del IVA en vivienda que propone el PP – El Confidencial Digital, 2 December 2026
 Cómo quedará la vivienda con el nuevo Gobierno del 29-N – Brains Real Estate
 Gobierno de PP y Vox: qué puede cambiar en la vivienda, el alquiler y la okupación – Ros Legal Abogados
 RealAdvisor – Villablino
@@ -3228,7 +3229,7 @@ Next door, Somiedo is an Asturian natural park and Biosphere Reserve (since 2000
 
 ## Forests you'll walk every weekend
 
-The valley is a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, with peaks above 2,000 metres and some of the finest birch forests in the Iberian Peninsula.
+The valley has peaks above 2,000 metres and some of the finest birch forests in the Iberian Peninsula.
 
 ## Living here, not just visiting
 Villablino sits at about 1,015 m in a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, with trails from every village and Leitariegos ski resort about 15 km away. It is a real town of 7,585 residents (INE, 2025), with fibre internet and services, and homes around €621/m² (average, November 2026). See the homes we have selected or read our full guide to Villablino .
@@ -3408,7 +3409,7 @@ Retiring without rent or a mortgage changes everything. With homes in Villablino
 Green valleys, four seasons, stone villages and no tourist crowds. Life is quiet, but everything you need day to day is within walking distance.
 
 ## A calm place with everything close by
-Villablino has 7,585 residents (INE, 2025), a health centre with an emergency service, pharmacies and shops within walking distance, and Hospital El Bierzo in Ponferrada as its reference hospital. Homes cost around €621/m² (average, November 2026), which lets many retirees buy outright and keep their savings. See the homes we have selected or read our full guide to Villablino .
+Villablino has 7,585 residents (INE, 2025), a health centre with an emergency service, pharmacies and shops within walking distance, and Hospital El Bierzo in Ponferrada as its reference hospital. Homes cost around €621/m² (average, November 2026). See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 How much do I need for the non-lucrative visa?
@@ -3556,7 +3557,7 @@ By La Comercial Inmobiliaria · Figures last checked 21 December 2026 · 5 min r
 A couple walking their dog on a green mountain path above a stone village. AI-generated illustration.
 ## What it is like
 
-The Laciana Valley is a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003, with peaks above 2,000 metres, birch forests and rivers. The weather has four real seasons: average highs of about 7°C in January and 28°C in July, with drier summers (approximate model averages).
+The Laciana Valley has peaks above 2,000 metres, birch forests and rivers. The weather has four real seasons: average highs of about 7°C in January and 28°C in July, with drier summers (approximate model averages).
 
 Real example · for sale now 3-bedroom, 74 m² flat in Villablino €42,000 South-facing · furnished · UNESCO valley. See the home →
 ## Wildlife
@@ -3729,10 +3730,10 @@ The biggest cost in retirement is housing. With homes in Villablino at around �
 
 ## Healthcare
 
-Visa applicants need private health insurance. Villablino has a health centre with an emergency service, and the reference hospital for the area is Hospital El Bierzo in Ponferrada.
+Visa applicants need private health insurance. Once you are a resident, ask your insurer which clinics and specialists in León and Ponferrada it covers.
 
 ## A calm place with everything close by
-Villablino has 7,585 residents (INE, 2025), a health centre with an emergency service, pharmacies and shops within walking distance, and Hospital El Bierzo in Ponferrada as its reference hospital. Homes cost around €621/m² (average, November 2026), which lets many retirees buy outright and keep their savings. See the homes we have selected or read our full guide to Villablino .
+Villablino has 7,585 residents (INE, 2025), a health centre with an emergency service, pharmacies and shops within walking distance, and Hospital El Bierzo in Ponferrada as its reference hospital. Homes cost around €621/m² (average, November 2026). See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 How much do I need to retire in Spain?
@@ -3758,12 +3759,12 @@ By La Comercial Inmobiliaria · Figures last checked 21 December 2026 · 5 min r
 Children playing and neighbours chatting in a lively Spanish town square at sunset. AI-generated illustration.
 ## A town built for walking
 
-Villablino has 7,585 residents (INE, 2025). Shops, pharmacies, banks, schools and the health centre are all in town, so most errands don't need a car.
+Shops, pharmacies, banks, schools and the health centre are all in town, so most errands don't need a car.
 
 Real example · for sale now 3-bedroom, 74 m² apartment in Villablino €42,000 South-facing · furnished · UNESCO valley. See the home →
 ## Nature on the doorstep
 
-The town sits in a UNESCO Biosphere Reserve of about 23,000 hectares, declared in 2003. Trails start from the villages, Leitariegos ski resort is about 15 km away, and a greenway of around 14 km follows the old mining railway.
+Trails start from the villages, and a greenway of around 14 km follows the old mining railway.
 
 ## Slower, but connected
 
@@ -3805,10 +3806,10 @@ Applicants for the non-lucrative visa need private health insurance valid in Spa
 
 ## What is near Villablino
 
-The town has a health centre with an emergency service and pharmacies. The reference hospital is Hospital El Bierzo in Ponferrada, 62 km away.
+Day-to-day care, prescriptions and emergencies are handled in town. For hospital and specialist care, Ponferrada is 62 km away.
 
 ## A calm place with everything close by
-Villablino has 7,585 residents (INE, 2025), a health centre with an emergency service, pharmacies and shops within walking distance, and Hospital El Bierzo in Ponferrada as its reference hospital. Homes cost around €621/m² (average, November 2026), which lets many retirees buy outright and keep their savings. See the homes we have selected or read our full guide to Villablino .
+Villablino has 7,585 residents (INE, 2025), a health centre with an emergency service, pharmacies and shops within walking distance, and Hospital El Bierzo in Ponferrada as its reference hospital. Homes cost around €621/m² (average, November 2026). See the homes we have selected or read our full guide to Villablino .
 
 ## Frequently asked questions
 Do I need private health insurance to move to Spain?

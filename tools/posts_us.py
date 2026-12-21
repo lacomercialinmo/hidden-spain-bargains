@@ -65,7 +65,7 @@ dict(slug="early-retirement-in-spain-for-americans", country=C, topic="retire", 
 <h2>Make your money last</h2>
 <p>The biggest cost in retirement is housing. With homes in Villablino at around {F('price_villablino')}, many retirees buy outright and live without rent or a mortgage.</p>
 <h2>Healthcare</h2>
-<p>Visa applicants need private health insurance. Villablino has a health centre with an emergency service, and the reference hospital for the area is Hospital El Bierzo in Ponferrada.</p>
+<p>Visa applicants need private health insurance. Once you are a resident, ask your insurer which clinics and specialists in León and Ponferrada it covers.</p>
 {villablino()}""",
   faq=[("How much do I need to retire in Spain?", "For the non-lucrative visa: " + F('nlv_income') + "."),
        ("Can I work on a non-lucrative visa?", "No. It is for people who live on their own means without working in Spain.")],
@@ -77,9 +77,9 @@ dict(slug="small-town-spain-vs-american-suburbs", country=C, topic="life", img="
   desc="Walk to the pharmacy, the bakery and the health centre. What daily life is like in a Spanish mountain town compared with a car-dependent suburb.",
   lead="In a Spanish town, daily life happens on foot. The pharmacy, the supermarket, the bank and the health centre are a short walk from home.",
   body=f"""<h2>A town built for walking</h2>
-<p>Villablino has {F('vb_population')}. Shops, pharmacies, banks, schools and the health centre are all in town, so most errands don't need a car.</p>
+<p>Shops, pharmacies, banks, schools and the health centre are all in town, so most errands don't need a car.</p>
 <h2>Nature on the doorstep</h2>
-<p>The town sits in a {F('vb_unesco')}. Trails start from the villages, Leitariegos ski resort is about 15 km away, and a greenway of around 14 km follows the old mining railway.</p>
+<p>Trails start from the villages, and a greenway of around 14 km follows the old mining railway.</p>
 <h2>Slower, but connected</h2>
 <p>Fibre internet, two airports within reach (León 98 km, Asturias 153 km) and, from Ponferrada, {F('pf_train')}.</p>
 {villablino()}""",
@@ -97,7 +97,7 @@ dict(slug="healthcare-in-spain-explained-for-americans", country=C, topic="retir
 <h2>Private insurance for visa holders</h2>
 <p>Applicants for the non-lucrative visa need private health insurance valid in Spain. Many digital nomads also start with private cover.</p>
 <h2>What is near Villablino</h2>
-<p>The town has a health centre with an emergency service and pharmacies. The reference hospital is Hospital El Bierzo in Ponferrada, 62 km away.</p>
+<p>Day-to-day care, prescriptions and emergencies are handled in town. For hospital and specialist care, Ponferrada is 62 km away.</p>
 {villablino()}""",
   faq=[("Do I need private health insurance to move to Spain?", "For the non-lucrative visa, yes. Check the requirements of your visa."),
        ("Is there a hospital near Villablino?", "Hospital El Bierzo in Ponferrada, 62 km away, is the reference hospital.")],
