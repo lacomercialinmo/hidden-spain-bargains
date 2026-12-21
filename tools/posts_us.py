@@ -7,11 +7,11 @@ dict(slug="moving-to-spain-from-the-us-2026", country=C, topic="visas", pillar=T
   kicker=TOPICS["visas"], title="Moving to Spain from the US in 2026: Visas That Work",
   h1="Moving to Spain from the US: the visas that actually work",
   desc="Americans can live in Spain with the digital nomad or non-lucrative visa. Income needed in 2026, healthcare, taxes and what a home costs.",
-  lead=f"Americans can stay in Spain as tourists for up to 90 days. To live here you need a visa, and the two that fit most people are the digital nomad visa ({F('dnv_income')}) and the non-lucrative visa ({F('nlv_income')}).",
+  lead=f"Americans can stay in Spain as tourists for up to 90 days in any 180-day period. To live here you need a visa, and the two that fit most people are the digital nomad visa ({F('dnv_income')}) and the non-lucrative visa ({F('nlv_income')}).",
   body=f"""<h2>Option 1: digital nomad visa</h2>
 <p>For remote employees of US companies and freelancers with clients outside Spain. You need {F('dnv_income')}.</p>
 <h2>Option 2: non-lucrative visa</h2>
-<p>For retirees and people living on savings, investments or pensions, with no work in Spain. You need {F('nlv_income')}. You also need private health insurance.</p>
+<p>For retirees and people living on savings, investments or pensions. You need {F('nlv_income')}. You also need private health insurance.</p>
 <h2>Taxes: the American exception</h2>
 <p>The US taxes its citizens on worldwide income wherever they live, and Spain taxes its residents too. The US–Spain tax treaty helps avoid paying twice, but you need a cross-border tax adviser before you move.</p>
 <h2>What a home costs</h2>
@@ -51,7 +51,7 @@ dict(slug="remote-work-in-spain-on-us-income", country=C, topic="work", img="nat
 <h2>Internet</h2>
 <p>For homes in the smaller villages we check the connection at the exact address before you decide.</p>
 {villablino()}""",
-  faq=[("Can I work for a US company while living in Spain?", "Yes, with the digital nomad visa, if most of your income comes from outside Spain."),
+  faq=[("Can I work for a US company while living in Spain?", "Yes, with the digital nomad visa, if no more than 20% of your work is for Spanish clients."),
        ("What income do I need?", Fc('dnv_income') + ".")],
   sources=src("dnv_income") + BASE_SOURCES),
 

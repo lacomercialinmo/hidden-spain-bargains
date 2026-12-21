@@ -35,11 +35,11 @@ dict(slug="whole-village-in-asturias-for-28500-euros", country=C, topic="cost", 
 <li><b>Real total cost.</b> Add taxes and fees to the price with our <a href="/buyers-guide/purchase-cost-calculator.html">purchase cost calculator</a>, then add the rebuild budget.</li></ul>
 <figure class="cover"><img src="/img/articles/whole-village-in-asturias-for-28500-euros-waterfall.jpg" alt="Waterfall in a green Spanish forest" loading="lazy"><figcaption>A waterfall in the woods (illustrative). Photo: Manuel Velazquez, CC BY 3.0, Wikimedia Commons.</figcaption></figure>
 <h2>Why western Asturias</h2>
-<p>This corner of Spain is green, quiet and close to the sea. Stone villages with slate roofs, chestnut woods and river valleys run all the way to beaches like Cadavedo, about half an hour's drive from many inland hamlets. Summers are mild and the landscape stays green all year, which is why many buyers from the UK and northern Europe look here instead of the costas.</p>
+<p>This corner of Spain is green, quiet and close to the sea. Stone villages with slate roofs, chestnut woods and river valleys run all the way to beaches like Cadavedo, about half an hour's drive from many inland hamlets. Summers are mild and the landscape stays green all year, which is why many buyers from the UK and northern Europe look here instead of the Costas.</p>
 <figure class="cover"><img src="/img/articles/whole-village-in-asturias-for-28500-euros-cadavedo-beach.jpg" alt="Cadavedo beach in Asturias under a blue sky" loading="lazy"><figcaption>Cadavedo beach, Asturias. Photo: Adbar, CC BY-SA 3.0, Wikimedia Commons.</figcaption></figure>
 <h2>Is it a good deal?</h2>
 <p>It can be, for the right buyer: someone with cash, time, a builder they trust and a clear plan, for example a rural retreat or a family project. For most people moving to Spain, a ready-to-live home in a small town costs a little more but gives you a doctor, shops and a train station from the first day.</p>
-<p>Read more: <a href="/guides/green-spain-for-brits-who-dont-want-the-costas.html">Green Spain for Brits who don't want the costas</a>.</p>
+<p>Read more: <a href="/guides/green-spain-for-brits-who-dont-want-the-costas.html">Green Spain: for Britons who don't want the Costas</a>.</p>
 <!--CLOSER-->""",
   faq=[("How much does the Asturian hamlet cost?", "€28,500 for 7 to 8 stone houses, about 13 buildings and 20,917 m² of land, according to the listing."),
        ("Can foreigners buy a village in Spain?", "Yes. Spain has no restriction on foreigners buying property; you need an NIE tax number and a Spanish bank account."),
@@ -53,7 +53,7 @@ dict(slug="spain-new-government-housing-plans-foreign-buyers", country=C, topic=
   kicker=TOPICS["cost"], title="Spain's New Government Housing Plans: What Buyers Need to Know",
   h1="Spain's new government: what its housing plans could mean for foreign buyers",
   desc="Spain's 29 November election could change VAT, rent rules and taxes for non-EU buyers. What is proposed, what is law today and what it means for you.",
-  lead="Spain voted on 29 November 2026, and housing is near the top of the new majority's to-do list. The People's Party (PP) won the general election and, together with Vox, holds at least the 176 seats needed for an absolute majority. Alberto Núñez Feijóo is expected to become prime minister, most likely with Vox's support.",
+  lead="Spain voted on 29 November 2026, and housing is near the top of the new majority's to-do list. The People's Party (PP) won the general election and, together with Vox, holds at least the 176 seats needed for an absolute majority. Alberto Núñez Feijóo is expected to become prime minister with Vox's backing.",
   body="""<p>If you are thinking of buying a home in Spain, this matters. Both parties campaigned on lower taxes for buyers, fewer rent rules and tougher action on squatters. One proposal also targets buyers from outside the European Union directly.</p>
 <div class="box"><p><b>The key point first: none of this is law yet.</b> Below is what was promised, what applies today, and how to read it as a foreign buyer.</p></div>
 <h2>Watch the 90-second summary</h2>

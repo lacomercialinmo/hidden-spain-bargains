@@ -30,7 +30,7 @@ dict(slug="retire-in-spain-on-a-uk-state-pension", country=C, topic="retire", im
   desc="How British pensioners retire to Spain in 2026: the non-lucrative visa, S1 healthcare, pension uprating and a home bought outright in a quiet mountain town.",
   lead=f"Retiring to Spain is still very possible after Brexit. {Fc('uk_pension_uprated')}, and {F('uk_s1')}.",
   body=f"""<h2>Step 1: the non-lucrative visa</h2>
-<p>This is the visa most retirees use. You need {F('nlv_income')}. A State Pension on its own is often not enough, but most retirees combine it with a workplace or private pension, or savings.</p>
+<p>This is the visa most retirees use. You need {F('nlv_income')}. A State Pension on its own is not enough, but most retirees combine it with a workplace or private pension, or savings.</p>
 <h2>Step 2: healthcare with the S1</h2>
 <p>{Fc('uk_s1')}. Before you reach State Pension age, plan for private health insurance.</p>
 <h2>Step 3: a home with no mortgage</h2>
@@ -49,7 +49,7 @@ dict(slug="uk-house-prices-vs-spain", country=C, topic="cost", img="town", mins=
   lead=f"The average UK home costs {F('price_uk')}. In Villablino, in north-west Spain, homes sell for around {F('price_villablino')}.",
   body=f"""{price_table([("United Kingdom (average home)", F('price_uk')), ("Spain (average, per m²)", F('price_spain')), ("Villablino (per m²)", F('price_villablino'))])}
 <h2>What that means in practice</h2>
-<p>Our current flat in Villablino has three bedrooms and 74 m² and is listed at €42,000. Add the regional transfer tax ({F('itp_cyl').split(' (')[0]} in Castile and León) and notary fees, and you have the full cost of owning a home with no mortgage.</p>
+<p>Our current flat in Villablino has three bedrooms and 74 m² and is listed at €42,000. Add the regional transfer tax ({F('itp_cyl').split(' (')[0]} in Castile and León) and notary fees, and you have the full cost of buying a home outright, with no mortgage.</p>
 <h2>The catch? There isn't one, but there is a trade-off</h2>
 <p>You won't be in a big city. You will be in a real town of {F('vb_population')}, surrounded by mountains, with fibre internet and services. For many people that is exactly the point.</p>
 {villablino()}""",
@@ -63,7 +63,7 @@ dict(slug="stop-renting-in-the-uk-own-a-home-in-spain", country=C, topic="cost",
   desc=f"The average UK rent is {F('rent_uk').split(' (')[0]}. Here is how buying a home outright in rural Spain compares, with real figures for 2026.",
   lead=f"The average private rent in the UK is {F('rent_uk')}. At that rate, a little over two years of rent would pay for our three-bedroom flat in Villablino.",
   body=f"""<h2>Rent vs own: a simple comparison</h2>
-<p>At {F('rent_uk')}, a tenant pays around £16,900 a year. Our three-bedroom flat in Villablino is listed at €42,000. That is only a little over two years of average UK rent, and then the home is yours.</p>
+<p>At {F('rent_uk')}, a tenant pays around £17,000 a year. Our three-bedroom flat in Villablino is listed at €42,000. That is only a little over two years of average UK rent, and then the home is yours.</p>
 <h2>What owning still costs</h2>
 <ul><li>The transfer tax when you buy: {F('itp_cyl')} in Castile and León.</li>
 <li>A yearly municipal tax (IBI), usually modest in small towns.</li>
@@ -80,7 +80,7 @@ dict(slug="work-remotely-from-spain-for-a-uk-company", country=C, topic="work", 
   desc="Keep your UK job and live in the Spanish mountains: the digital nomad visa, the income you need in 2026, internet and time zone.",
   lead=f"The Spanish digital nomad visa lets you live in Spain while you work for a UK employer or clients. You need {F('dnv_income')}.",
   body=f"""<h2>Who the visa is for</h2>
-<p>Employees of foreign companies and freelancers with foreign clients. You need {F('dnv_income')}.</p>
+<p>Employees of foreign companies and freelancers with foreign clients who meet the income rule above.</p>
 <h2>Time zone</h2>
 <p>Spain is one hour ahead of the UK all year, so your working day lines up almost exactly with your colleagues'.</p>
 <h2>Internet in the mountains</h2>
@@ -104,7 +104,7 @@ dict(slug="green-spain-for-brits-who-dont-want-the-costas", country=C, topic="li
 <h2>Winter sports and walking</h2>
 <p>Leitariegos ski resort is about 15 km from Villablino, and trails start from the villages of the valley.</p>
 {villablino()}""",
-  faq=[("Is north-west Spain rainy?", "Yes, it is greener and wetter than southern Spain, especially outside the summer months, which are drier: " + F('vb_climate') + "."),
+  faq=[("Is north-west Spain rainy?", "Yes, it is greener and wetter than southern Spain, especially from autumn to spring. Summers are drier. Typical figures: " + F('vb_climate').replace(', with drier summers', '') + "."),
        ("Are there bears near Villablino?", "Yes, in the surrounding mountains, not in town.")],
   sources=src("vb_climate", "somiedo") + BASE_SOURCES),
 ]

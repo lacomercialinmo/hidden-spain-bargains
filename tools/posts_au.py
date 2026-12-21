@@ -80,7 +80,7 @@ dict(slug="living-in-the-middle-of-europe", country=C, topic="life", img="town",
   body=f"""<h2>Connected, even from the mountains</h2>
 <p>Villablino is 98 km from León Airport and 153 km from Asturias Airport. From Ponferrada there is {F('pf_train')}, and Madrid's airport connects to the whole of Europe.</p>
 <h2>Same time zone as Paris and Rome</h2>
-<p>Spain runs on Central European Time, so calls with friends in London, Paris or Berlin are easy. Calls home need planning: eastern Australia is around eight to ten hours ahead of Spain, depending on the season.</p>
+<p>Spain runs on Central European Time, so calls with friends in Paris, Rome or Berlin are easy, and London is just an hour behind. Calls home need planning: eastern Australia is around eight to ten hours ahead of Spain, depending on the season.</p>
 <h2>A base that costs little</h2>
 <p>With homes in Villablino around {F('price_villablino')}, you can own your base in Europe outright and spend on travel instead of rent.</p>
 {villablino()}""",
@@ -92,7 +92,7 @@ dict(slug="christmas-in-the-snow-seasons-reversed", country=C, topic="life", img
   kicker=TOPICS["life"], title="Christmas in the Snow: Living the Seasons the Other Way Round",
   h1="Christmas in the snow: the seasons, the other way round",
   desc="A white Christmas, a ski slope 15 km away and fresh summers: the seasons in north-west Spain for people raised down under.",
-  lead="You've seen it on cards all your life. In the mountains of north-west Spain, Christmas really can be white, and summer arrives in July.",
+  lead="You've seen it on cards all your life. In the mountains of north-west Spain, Christmas really can be white, and July is high summer.",
   body=f"""<h2>Winter</h2>
 <p>Leitariegos ski resort is about 15 km from Villablino. The climate has {F('vb_climate')}.</p>
 <h2>Summer without the burn</h2>

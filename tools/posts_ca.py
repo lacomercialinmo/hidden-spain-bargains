@@ -25,10 +25,10 @@ dict(slug="moving-to-spain-from-canada-2026", country=C, topic="visas", pillar=T
 dict(slug="from-toronto-to-castellon", country=C, topic="cost", mins=6,
   kicker=TOPICS["cost"], title="From Toronto to Castellón: Trading Stress for the Sea",
   h1="From Toronto to Castellón: trading stress for the Mediterranean",
-  desc="A Toronto home averages about C$1 million. On Spain's Castellón coast, homes average about €1,520/m², with mild winters and warm seas.",
+  desc="A Toronto home averages about C$1 million. In Spain's Castellón province, homes average about €1,520/m², with mild winters and warm seas.",
   lead=f"You work hard, you pay a fortune and you still feel you're running to stand still. The average home in the Greater Toronto Area sells for {F('price_toronto')}. On the Mediterranean coast of Castellón, homes average {F('cs_price_prov')}.",
   body=f"""<h2>A different kind of rich</h2>
-<p>Some of the happiest people we know left big, expensive cities for smaller places where life is slower. Castellón is that kind of place: a Mediterranean province between Valencia and Barcelona, with beaches, orange groves, mountain villages inland and a calm provincial capital.</p>
+<p>Some of the happiest people we know left big, expensive cities for smaller places where life is slower. Castellón is that kind of place: a Mediterranean province between Valencia and Catalonia, with beaches, orange groves, mountain villages inland and a calm provincial capital.</p>
 <h2>The numbers</h2>
 {price_table([("Greater Toronto Area (average)", F('price_toronto')), ("Castellón province (per m²)", F('cs_price_prov').split(', the lowest')[0]), ("Castellón city (per m²)", F('cs_price_city'))])}
 <h2>The weather you've been dreaming of in February</h2>
@@ -72,7 +72,7 @@ dict(slug="trade-canadian-winters-for-spanish-ones", country=C, topic="life", im
 <p>On the Mediterranean coast, Castellón has {F('cs_climate')}. <a href="/guides/from-toronto-to-castellon.html">Read our Toronto-to-Castellón guide</a>.</p>
 {villablino()}""",
   faq=[("Does it snow in Villablino?", "Yes, especially in the mountains around it. Leitariegos ski resort is about 15 km away."),
-       ("What are winters like in Castellón?", Fc('cs_climate') + ".")],
+       ("What is the climate like in Castellón?", Fc('cs_climate') + ".")],
   sources=src("vb_climate", "cs_climate") + BASE_SOURCES),
 
 dict(slug="work-remotely-from-spain-for-a-canadian-company", country=C, topic="work", img="nature", mins=5,
@@ -81,11 +81,11 @@ dict(slug="work-remotely-from-spain-for-a-canadian-company", country=C, topic="w
   desc="Keep your Canadian job and live in Spain: the digital nomad visa income for 2026, time zones, internet in small towns and taxes to plan.",
   lead=f"Your job is already remote. The only thing tying you to an expensive city is habit. With the Spanish digital nomad visa you need {F('dnv_income')}.",
   body=f"""<h2>The visa</h2>
-<p>You need {F('dnv_income')}, plus a degree or proven experience and a letter from your employer or contracts with clients.</p>
+<p>As well as the income above, you need a degree or proven experience and a letter from your employer or contracts with clients.</p>
 <h2>Time zone</h2>
 <p>For most of the year Spain is six hours ahead of Toronto. A common rhythm: your own time in the morning, Canadian meetings in the afternoon.</p>
 <h2>Internet</h2>
-<p>For homes in the smaller villages we check the connection at the exact address before you decide.</p>
+<p>Villablino has fibre internet in town plus 4G and 5G. For homes in the smaller villages we check the connection at the exact address before you decide.</p>
 <h2>Taxes</h2>
 <p>If you live in Spain more than 183 days a year you normally become a Spanish tax resident. Plan the move with a cross-border tax adviser.</p>
 {villablino()}""",

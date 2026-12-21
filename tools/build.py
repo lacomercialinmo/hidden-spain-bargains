@@ -332,7 +332,7 @@ def homepage(guides):
     latest = [g for g in guides if g.get("pillar")][:3] + [g for g in guides if g.get("topic") in ("cost", "life") and not g.get("pillar")][:3]
     faqs = [("How does your home search work?", "Tell us what you need, we send you a shortlist with area guides, the owner shows you the home in person or by video call, and we negotiate the price for you."),
             ("How much do you charge?", "You only pay if you buy. Our fee is half of the saving we negotiate on the advertised price, VAT included, with a minimum of €605 (€500 + VAT). Example: if we get an €80,000 home down to €70,000, you save €10,000 and our fee is €5,000. If you do not buy, you pay nothing."),
-            ("Can I buy without travelling to Spain?", "Yes. You can view by video call and sign through a power of attorney. You will need an NIE, the tax number every foreign buyer needs.")]
+            ("Can I buy without travelling to Spain?", "Yes. You can view by video call and sign through a power of attorney. You will need an NIE, the tax number every foreign buyer must have.")]
     faq_html = "".join(f"<details><summary>{e(q)}</summary><p>{a}</p></details>" for q, a in faqs)
     ld = [{"@context": "https://schema.org", "@type": "RealEstateAgent", "name": "Hidden Spain Bargains by La Comercial Inmobiliaria", "url": BASE + "/",
            "telephone": "+34641188959", **({"email": CONTACT_EMAIL} if CONTACT_EMAIL else {}), "areaServed": ["León", "El Bierzo", "Villablino", "Spain"], "knowsLanguage": ["en", "es"]},
